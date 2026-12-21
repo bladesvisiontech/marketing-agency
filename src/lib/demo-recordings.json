@@ -1,0 +1,1494 @@
+{
+ "restaurantes-es": {
+  "src": "/audio/restaurantes-es.m4a",
+  "duration": 78.2,
+  "transcript": [
+   {
+    "start": 0.6,
+    "role": "agent",
+    "text": "¡Gracias por llamar a La Fogata Cocina Latina! ¿En qué le puedo ayudar hoy?"
+   },
+   {
+    "start": 5.08,
+    "role": "caller",
+    "text": "Hola, buenas tardes. Me quisiera reservar una mesa para este sábado, como a las siete de la noche, son dos, ocho personas."
+   },
+   {
+    "start": 13.04,
+    "role": "agent",
+    "text": "Perfecto, para este sábado a las siete, para ocho personas, ¿verdad?  Tengo"
+   },
+   {
+    "start": 16.96,
+    "role": "caller",
+    "text": "Correcto. Al"
+   },
+   {
+    "start": 16.93,
+    "role": "agent",
+    "text": "mesa a las siete o siete y media.  ¿Le reservo a las siete?"
+   },
+   {
+    "start": 20.59,
+    "role": "caller",
+    "text": "siete y media estaría mejor."
+   },
+   {
+    "start": 23.56,
+    "role": "agent",
+    "text": "Listo, mesa para ocho este sábado a las siete y media.  ¿Me da su nombre y un número de teléfono?"
+   },
+   {
+    "start": 28.87,
+    "role": "caller",
+    "text": "Claro, antes me gustaría saber, ¿ustedes tienen opciones vegetarianas?"
+   },
+   {
+    "start": 32.64,
+    "role": "caller",
+    "text": "Hay amigos que no comen carne."
+   },
+   {
+    "start": 36.08,
+    "role": "agent",
+    "text": "Sí, claro. Tenemos opciones vegetarianas, como arepas de vegetales, pupusas de frijol negro y un plato de vegetales a la parrilla.   ¿Le tomo la reserva?"
+   },
+   {
+    "start": 45.51,
+    "role": "caller",
+    "text": "Sí, por favor."
+   },
+   {
+    "start": 47.74,
+    "role": "agent",
+    "text": "Listo, solo me falta su nombre y un teléfono para confirmar."
+   },
+   {
+    "start": 50.94,
+    "role": "caller",
+    "text": "Dale, mi nombre es José Vargas, Mi número de teléfono es el siete cuarenta y tres, quinientos cincuenta y cinco, cero uno cuarenta y"
+   },
+   {
+    "start": 62.31,
+    "role": "agent",
+    "text": "Listo, José.  Ya quedó su mesa para ocho este sábado veinticuatro de octubre a las siete y media.  Le va a llegar un mensaje de confirmación.  ¡Nos vemos el sábado!"
+   },
+   {
+    "start": 71.3,
+    "role": "caller",
+    "text": "Gracias, muy amable."
+   },
+   {
+    "start": 73.79,
+    "role": "agent",
+    "text": "Con gusto, José. Que tenga linda tarde. Nos vemos el sábado. Hasta luego."
+   }
+  ],
+  "callId": "call_70a1aae6f252564a0f8fc4a06f9"
+ },
+ "restaurantes-en": {
+  "src": "/audio/restaurantes-en.m4a",
+  "duration": 91.2,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Thanks for calling Lone Star Latin Kitchen! How can I help you today?"
+   },
+   {
+    "start": 5.1,
+    "role": "caller",
+    "text": "Hey. I was hoping to book a table for two this Saturday night around seven thirty if you have anything open."
+   },
+   {
+    "start": 9.97,
+    "role": "caller",
+    "text": "It's actually our tenth anniversary, so I wanted to make it a little special."
+   },
+   {
+    "start": 15.07,
+    "role": "agent",
+    "text": "Congrats!  I can hold a table for two this Saturday at 7:30, or if you want a little more privacy, I can do 8:00.  Which one works better for you?"
+   },
+   {
+    "start": 24.57,
+    "role": "caller",
+    "text": "Oh, thanks. Seven thirty is perfect. Is there any way you guys could decorate the table a bit or do something special for the anniversary?"
+   },
+   {
+    "start": 31.65,
+    "role": "caller",
+    "text": "Like flowers, a candle, or maybe some dessert?"
+   },
+   {
+    "start": 34.92,
+    "role": "agent",
+    "text": "That sounds lovely.  I can leave a note for the team to add a candle and some extra touches.  We don't do flowers in-house, but we can definitely get you dessert.  Do you have a specific dessert in mind, or just let them surprise you?"
+   },
+   {
+    "start": 49.18,
+    "role": "caller",
+    "text": "Oh, a surprise would be fun. Just let them pick something nice. And is parking easy there?"
+   },
+   {
+    "start": 53.53,
+    "role": "caller",
+    "text": "or should we plan extra time?"
+   },
+   {
+    "start": 56.05,
+    "role": "agent",
+    "text": "Parking's easy — there's a free lot right behind the building, so you won't need extra time.  You'll be all set for seven thirty.  Can I get your name and a number to send the confirmation?"
+   },
+   {
+    "start": 66.29,
+    "role": "caller",
+    "text": "Yeah. It's Ryan Brooks. And my number is seven one three five five five zero one four three."
+   },
+   {
+    "start": 74.04,
+    "role": "agent",
+    "text": "Perfect, Ryan.  You're all set for Saturday at 7:30, table for two, with a little anniversary surprise.  You'll get a confirmation text soon.  Happy anniversary, and we'll see you then!"
+   },
+   {
+    "start": 84.87,
+    "role": "caller",
+    "text": "Awesome. Thanks so much. Bye."
+   },
+   {
+    "start": 88.16,
+    "role": "agent",
+    "text": "You're welcome. Have a great anniversary. Bye!"
+   }
+  ],
+  "callId": "call_cdbf7ce2f57ba4765686869015a"
+ },
+ "barberias-y-salones-es": {
+  "src": "/audio/barberias-y-salones-es.m4a",
+  "duration": 85.7,
+  "transcript": [
+   {
+    "start": 0.46,
+    "role": "agent",
+    "text": "¡Qué tal! Gracias por llamar a Corte Fino Barber Studio. ¿Quiere agendar un corte?"
+   },
+   {
+    "start": 5.58,
+    "role": "caller",
+    "text": "Hola, buenas tardes. Quiero agendar un fade con Luis para mañana, en la tarde, si es posible."
+   },
+   {
+    "start": 11.46,
+    "role": "agent",
+    "text": "Perfecto, mañana jueves en la tarde con Luis.  Tengo dos huecos: a las cuatro y media o a las seis.  ¿Cuál le queda mejor?"
+   },
+   {
+    "start": 18.7,
+    "role": "caller",
+    "text": "El espacio de las seis está mejor porque salgo a esa hora del trabajo."
+   },
+   {
+    "start": 23.33,
+    "role": "agent",
+    "text": "Listo, le agendo el fade con Luis para mañana a las seis.  ¿Me da"
+   },
+   {
+    "start": 26.66,
+    "role": "caller",
+    "text": "Vale. ¿Y y"
+   },
+   {
+    "start": 26.61,
+    "role": "agent",
+    "text": "su nombre y un teléfono para mandarle la"
+   },
+   {
+    "start": 28.26,
+    "role": "caller",
+    "text": "discúlpame, ¿cuánto cuánto me saldría si también me arreglan la barba?"
+   },
+   {
+    "start": 33.84,
+    "role": "agent",
+    "text": "No se preocupe, le digo: el corte fade y barba con Luis le salen en cincuenta dólares en total.  ¿Quiere"
+   },
+   {
+    "start": 39.98,
+    "role": "caller",
+    "text": "Oh, perfecto."
+   },
+   {
+    "start": 39.95,
+    "role": "agent",
+    "text": "que lo agendemos así, corte y barba?"
+   },
+   {
+    "start": 43.12,
+    "role": "agent",
+    "text": "Listo, entonces le"
+   },
+   {
+    "start": 42.75,
+    "role": "caller",
+    "text": "Sí, pero me gustaría también saber si si otro día tengo que reservar o puedo llegar así nomás."
+   },
+   {
+    "start": 50.86,
+    "role": "agent",
+    "text": "Puede llegar sin cita, aceptamos walk-ins, pero la espera suele ser de veinte a cuarenta minutos.  Si quiere evitar la espera, siempre es mejor reservar.  ¿Me da su nombre y un número para confirmar la cita de mañana?"
+   },
+   {
+    "start": 62.96,
+    "role": "caller",
+    "text": "Claro, es Carlos Méndez. El número de teléfono es siete trece cinco cincuenta y cinco, cero uno cuarenta y cuatro."
+   },
+   {
+    "start": 70.04,
+    "role": "agent",
+    "text": "Listo, Carlos.  Ya quedó agendado para mañana a las seis con Luis, para corte fade y barba.  Le va a llegar un mensaje de confirmación.  ¡Nos vemos mañana!"
+   },
+   {
+    "start": 78.73,
+    "role": "caller",
+    "text": "Gracias, nos vemos mañana."
+   },
+   {
+    "start": 81.59,
+    "role": "agent",
+    "text": "Gracias a usted, Carlos. Que tenga buena tarde, nos vemos mañana. Hasta luego."
+   }
+  ],
+  "callId": "call_33ee917736dd93e9555ae5a49bb"
+ },
+ "barberias-y-salones-en": {
+  "src": "/audio/barberias-y-salones-en.m4a",
+  "duration": 66.2,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Hey, thanks for calling Sharp Line Barber Studio. Looking to book a cut?"
+   },
+   {
+    "start": 5.66,
+    "role": "caller",
+    "text": "Hey. Actually, I've got a four o'clock with Andres today, but I'm stuck on I ten and gonna be about twenty minutes late. Is that still okay?"
+   },
+   {
+    "start": 12.85,
+    "role": "agent",
+    "text": "Running late happens.  If you're about twenty minutes out, you might need to reschedule since it's past our fifteen-minute window.  Want me to check if Andrés can squeeze you in later today, or just push it to tomorrow?"
+   },
+   {
+    "start": 24.72,
+    "role": "caller",
+    "text": "Yeah. Let's just move it to tomorrow at the same time."
+   },
+   {
+    "start": 27.24,
+    "role": "caller",
+    "text": "That'd be easier."
+   },
+   {
+    "start": 29.33,
+    "role": "agent",
+    "text": "Perfect, I'll move you to tomorrow at 4 with Andrés.  You'll get a confirmation text.  Anything else I can help with?"
+   },
+   {
+    "start": 36.69,
+    "role": "caller",
+    "text": "Yeah. Actually, how much is a hot towel shave?"
+   },
+   {
+    "start": 38.99,
+    "role": "caller",
+    "text": "Kinda wanna add that for tomorrow too."
+   },
+   {
+    "start": 41.84,
+    "role": "agent",
+    "text": "The hot towel shave is thirty dollars.  Want to add that to your four o'clock with Andrés tomorrow?"
+   },
+   {
+    "start": 48.15,
+    "role": "caller",
+    "text": "Yeah. Go ahead and add it."
+   },
+   {
+    "start": 50.49,
+    "role": "agent",
+    "text": "You're all set for a haircut and hot towel shave with Andrés tomorrow at 4.  You'll get a confirmation text.  Anything else I can help with?"
+   },
+   {
+    "start": 59.36,
+    "role": "caller",
+    "text": "Nope. That's it."
+   },
+   {
+    "start": 60.27,
+    "role": "caller",
+    "text": "Thanks so much."
+   },
+   {
+    "start": 61.23,
+    "role": "caller",
+    "text": "Bye."
+   },
+   {
+    "start": 63.33,
+    "role": "agent",
+    "text": "Alright, take care, see you tomorrow. Have a good one!"
+   }
+  ],
+  "callId": "call_7a7fea4d6298cf460632839b657"
+ },
+ "contadores-es": {
+  "src": "/audio/contadores-es.m4a",
+  "duration": 124.6,
+  "transcript": [
+   {
+    "start": 0.64,
+    "role": "agent",
+    "text": "Buenas, gracias por llamar a Rivera Tax & Accounting. ¿En qué le puedo servir?"
+   },
+   {
+    "start": 4.84,
+    "role": "caller",
+    "text": "Hola, ¿con quién tengo el gusto de hablar?"
+   },
+   {
+    "start": 8.09,
+    "role": "agent",
+    "text": "Soy la recepcionista virtual de Rivera Tax and Accounting.  ¿En qué le puedo ayudar?"
+   },
+   {
+    "start": 12.99,
+    "role": "caller",
+    "text": "Mira, lo que sucede es que quiero hacer mis taxes este año. ¿Ustedes me pueden ayudar?"
+   },
+   {
+    "start": 18.28,
+    "role": "agent",
+    "text": "Claro que sí, nos encargamos de eso.  ¿Quiere agendar una cita esta semana o prefiere la próxima?"
+   },
+   {
+    "start": 24.5,
+    "role": "caller",
+    "text": "Sí, esta semana estaría bien. Pues yo me dedico a trabajar por mi cuenta, yo limpio casas."
+   },
+   {
+    "start": 31.91,
+    "role": "agent",
+    "text": "Perfecto, entonces sería para persona independiente.  ¿Prefiere venir"
+   },
+   {
+    "start": 35.55,
+    "role": "caller",
+    "text": "Correcto."
+   },
+   {
+    "start": 35.53,
+    "role": "agent",
+    "text": "este viernes en la tarde o el sábado por la mañana?"
+   },
+   {
+    "start": 39.25,
+    "role": "caller",
+    "text": "El viernes en la tarde, y, pues, dime qué papeles tengo que llevar."
+   },
+   {
+    "start": 44.5,
+    "role": "agent",
+    "text": "Claro. Necesita traer su identificación, la carta de ITIN si tiene, los formularios de ingresos y gastos, el último reporte de impuestos y los datos bancarios para el depósito.  Y si tiene dependientes, también los números de seguro o ITIN.  ¿Le queda bien a las cinco o a las seis el viernes?"
+   },
+   {
+    "start": 61.05,
+    "role": "caller",
+    "text": "A las cinco está bien, pero hay una cosa, mi esposa no tiene seguridad."
+   },
+   {
+    "start": 67.1,
+    "role": "agent",
+    "text": "No se preocupe.  Si su esposa no tiene seguro social, le podemos ayudar con la solicitud o renovación de ITIN.   ¿Quiere que agendemos la cita para ambos este viernes a las cinco?"
+   },
+   {
+    "start": 78.26,
+    "role": "caller",
+    "text": "Sí, por favor. Y también dime, pues, cuánto cuesta, qué cobran ustedes por la declaración de alguien que trabajaba por su cuenta como yo."
+   },
+   {
+    "start": 86.57,
+    "role": "agent",
+    "text": "Para personas independientes, el precio empieza desde trescientos dólares.  Ya en la cita el contador revisa todo y le confirma el costo final.   Entonces, lo agendo para este viernes a las cinco para usted y su esposa.  ¿Me"
+   },
+   {
+    "start": 99.06,
+    "role": "caller",
+    "text": "Sí, por favor."
+   },
+   {
+    "start": 98.98,
+    "role": "agent",
+    "text": "regala su nombre completo y un número de teléfono para confirmar?"
+   },
+   {
+    "start": 102.52,
+    "role": "caller",
+    "text": "Sí, claro, mi nombre es es Mario Gómez, y mi número de teléfono es siete trece cinco cinco cinco cero uno cuarenta"
+   },
+   {
+    "start": 111.58,
+    "role": "agent",
+    "text": "Perfecto, Mario.   Ya quedó agendada para este viernes a las cinco,"
+   },
+   {
+    "start": 115.17,
+    "role": "caller",
+    "text": "y"
+   },
+   {
+    "start": 115.12,
+    "role": "agent",
+    "text": "para usted y su esposa.   Le va a llegar un mensaje de confirmación a ese número.   Nos vemos el viernes. Que tenga buena tarde."
+   },
+   {
+    "start": 120.57,
+    "role": "caller",
+    "text": "Dale, muchas gracias."
+   }
+  ],
+  "callId": "call_ccbbf1332e7a3d4df7304ee761c"
+ },
+ "contadores-en": {
+  "src": "/audio/contadores-en.m4a",
+  "duration": 141,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Hi, thank you for calling Bayou City Tax & Accounting. How can I help?"
+   },
+   {
+    "start": 5.74,
+    "role": "caller",
+    "text": "Hey. Yeah. I opened a food truck this year, and I've never filed taxes for a business before."
+   },
+   {
+    "start": 12.32,
+    "role": "agent",
+    "text": "That's actually really common.  An accountant can walk you through it step by step.  Want to book a time this week, or would next week work better?"
+   },
+   {
+    "start": 20.9,
+    "role": "caller",
+    "text": "This week works if you have anything open."
+   },
+   {
+    "start": 23.73,
+    "role": "agent",
+    "text": "Yeah, we've got some spots.  Tomorrow's pretty open — afternoon or late morning.  Saturday we do 10 or noon.  Which one works best for you?"
+   },
+   {
+    "start": 32.82,
+    "role": "caller",
+    "text": "Let's go with tomorrow, late morning."
+   },
+   {
+    "start": 34.52,
+    "role": "caller",
+    "text": "That's easier for me."
+   },
+   {
+    "start": 36.6,
+    "role": "agent",
+    "text": "Perfect, tomorrow late morning.  What's your name and the best number to reach you?"
+   },
+   {
+    "start": 41.56,
+    "role": "caller",
+    "text": "Yeah. It's Jason Miller. And my number is seven one three five five five zero one forty seven."
+   },
+   {
+    "start": 48,
+    "role": "agent",
+    "text": "Got it, Jason.  You're all set for tomorrow.  You'll get a confirmation text.  Just bring your ID, last year's return if you have it, income and expense records, and any tax documents.  Anything else you need help with?"
+   },
+   {
+    "start": 61.4,
+    "role": "caller",
+    "text": "Yeah. So am I supposed to be paying anything during the year?"
+   },
+   {
+    "start": 64.11,
+    "role": "caller",
+    "text": "Like, I just kinda waited till now."
+   },
+   {
+    "start": 67,
+    "role": "agent",
+    "text": "That’s totally normal. A lot of people do that.  The accountant will go over everything with you at your appointment and let you know if anything needs to be fixed.  You’re good for now.  Anything else you're wondering about?"
+   },
+   {
+    "start": 79.21,
+    "role": "caller",
+    "text": "Yeah. Can you guys also help with monthly bookkeeping?"
+   },
+   {
+    "start": 81.98,
+    "role": "caller",
+    "text": "Just don't wanna fall behind on that."
+   },
+   {
+    "start": 84.33,
+    "role": "agent",
+    "text": "Yeah, we can definitely do monthly bookkeeping.  The accountant can go over your options with you at your appointment and help set it up, so you don't have to worry about falling behind.  You're on the right track."
+   },
+   {
+    "start": 97.04,
+    "role": "caller",
+    "text": "Oh, cool. One more thing. My wife needs to renew her ITIN, but I'm a little nervous about mailing her passport. Is there another way to do that?"
+   },
+   {
+    "start": 105.58,
+    "role": "agent",
+    "text": "Yeah, you actually don't have to mail her passport.  We're a Certifying Acceptance Agent, so she can bring it in and we verify it here.  Makes it a lot less stressful.  Want to book her for the same time, or a different day?"
+   },
+   {
+    "start": 118.39,
+    "role": "caller",
+    "text": "Oh, that's way better. Yeah. Just book her with me tomorrow if that's okay."
+   },
+   {
+    "start": 122.61,
+    "role": "agent",
+    "text": "Alright, I'll put you both down for tomorrow late morning.  She just needs to bring her passport and any ITIN letters she has.  You'll both get a confirmation text.  Anything else I can help with?"
+   },
+   {
+    "start": 134.07,
+    "role": "caller",
+    "text": "Nope. That's everything. Thanks so much."
+   },
+   {
+    "start": 136.19,
+    "role": "caller",
+    "text": "Bye."
+   },
+   {
+    "start": 137.78,
+    "role": "agent",
+    "text": "Thanks, Jason. See you both tomorrow. Have a great day!"
+   }
+  ],
+  "callId": "call_25bf9eebcf1eb8389a5ca74e88f"
+ },
+ "abogados-es": {
+  "src": "/audio/abogados-es.m4a",
+  "duration": 49.3,
+  "transcript": [
+   {
+    "start": 0.52,
+    "role": "agent",
+    "text": "Morales Law Group, buenas. ¿En qué le podemos ayudar?"
+   },
+   {
+    "start": 4.13,
+    "role": "caller",
+    "text": "¿Cómo estás?"
+   },
+   {
+    "start": 4.85,
+    "role": "caller",
+    "text": "Mira, tuve un accidente de carro ayer en la seis diez, me chocaron por detrás."
+   },
+   {
+    "start": 10.74,
+    "role": "agent",
+    "text": "Entiendo.  ¿Tuvo alguna lesión o fue solo daño al carro?"
+   },
+   {
+    "start": 14.43,
+    "role": "caller",
+    "text": "Oh, sí, me duele mucho el cuello y, pues, fui a urgencias anoche. ¿Qué puedo hacer?"
+   },
+   {
+    "start": 19.15,
+    "role": "agent",
+    "text": "Lo siento mucho.  Ya le marco como urgente y un abogado le va a llamar hoy mismo.  ¿Me da su nombre y un número de teléfono?"
+   },
+   {
+    "start": 26.11,
+    "role": "caller",
+    "text": "Claro, mi nombre es Jorge Ramírez, El número de teléfono es siete trece cinco cincuenta y cinco, cero uno cuarenta y ocho."
+   },
+   {
+    "start": 33.24,
+    "role": "agent",
+    "text": "Perfecto, Jorge.  Ya"
+   },
+   {
+    "start": 34.71,
+    "role": "caller",
+    "text": "¿La consulta"
+   },
+   {
+    "start": 34.66,
+    "role": "agent",
+    "text": "marqué su caso"
+   },
+   {
+    "start": 35.27,
+    "role": "caller",
+    "text": "tiene costo?"
+   },
+   {
+    "start": 37.12,
+    "role": "agent",
+    "text": "No, la consulta es completamente gratis.  El"
+   },
+   {
+    "start": 39.65,
+    "role": "caller",
+    "text": "Ah, ok."
+   },
+   {
+    "start": 39.41,
+    "role": "agent",
+    "text": "abogado le va a explicar todo cuando le llame hoy."
+   },
+   {
+    "start": 43.02,
+    "role": "caller",
+    "text": "Vale, espero la llamada, muchas gracias."
+   },
+   {
+    "start": 45.99,
+    "role": "agent",
+    "text": "Gracias a usted, Jorge. Que se recupere pronto.  Buenas"
+   },
+   {
+    "start": 49.28,
+    "role": "agent",
+    "text": "tardes."
+   }
+  ],
+  "callId": "call_0deb8f00a5e056e0dc776de3d56"
+ },
+ "abogados-en": {
+  "src": "/audio/abogados-en.m4a",
+  "duration": 79.7,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Carter & Hayes Law Group, how can we help you?"
+   },
+   {
+    "start": 4.32,
+    "role": "caller",
+    "text": "Hi. Yeah. I just got served with custody papers."
+   },
+   {
+    "start": 7.73,
+    "role": "agent",
+    "text": "I'm sorry you're dealing with that.  Are you looking to set up a consultation with one of our attorneys?"
+   },
+   {
+    "start": 13.83,
+    "role": "caller",
+    "text": "Yeah. I think I do. The first hearing is actually next Tuesday."
+   },
+   {
+    "start": 17.85,
+    "role": "agent",
+    "text": "Okay, that's coming up fast.  I'll mark this as urgent so an attorney calls you today.  Can I get your name and a callback number?"
+   },
+   {
+    "start": 25.68,
+    "role": "caller",
+    "text": "Yeah. It's Marcus Hill. And my number is seven one three five five five zero one four nine."
+   },
+   {
+    "start": 32.16,
+    "role": "agent",
+    "text": "Got it, Marcus.  When did you get served, and can you give me a quick idea of what's in the papers?"
+   },
+   {
+    "start": 38.76,
+    "role": "caller",
+    "text": "I got them yesterday. It's about changing the custody schedule."
+   },
+   {
+    "start": 42.61,
+    "role": "caller",
+    "text": "My ex wants to switch things up and get more time with our son."
+   },
+   {
+    "start": 45.71,
+    "role": "caller",
+    "text": "That's kinda all I know right now."
+   },
+   {
+    "start": 48.19,
+    "role": "agent",
+    "text": "That's totally fine.  I've marked this urgent, so an attorney will call you today to go over the next steps before Tuesday.  Anything else you want me to pass along?"
+   },
+   {
+    "start": 57.47,
+    "role": "caller",
+    "text": "Yeah. Just wondering. How much is a consultation?"
+   },
+   {
+    "start": 60.49,
+    "role": "caller",
+    "text": "And does that go toward hiring?"
+   },
+   {
+    "start": 61.93,
+    "role": "caller",
+    "text": "you if I decide to?"
+   },
+   {
+    "start": 64.3,
+    "role": "agent",
+    "text": "Yeah, the consultation is a hundred dollars, but if you hire the firm, that goes right toward your case.   So you're not paying extra."
+   },
+   {
+    "start": 72.76,
+    "role": "caller",
+    "text": "Oh, perfect."
+   },
+   {
+    "start": 75.27,
+    "role": "agent",
+    "text": "Alright, Marcus, you're all set. Someone will call you today. Take care, and good luck."
+   }
+  ],
+  "callId": "call_31fe09b8efdc843d4d462bbdf9b"
+ },
+ "hvac-y-plomeria-es": {
+  "src": "/audio/hvac-y-plomeria-es.m4a",
+  "duration": 94.8,
+  "transcript": [
+   {
+    "start": 0.6,
+    "role": "agent",
+    "text": "Gracias por llamar a Polar Air Heating & Cooling. ¿Qué está pasando con su aire?"
+   },
+   {
+    "start": 5.17,
+    "role": "caller",
+    "text": "Hola. Mi aire aire caliente desde"
+   },
+   {
+    "start": 11.76,
+    "role": "agent",
+    "text": "Entiendo, su aire está sacando calor.  ¿Desde cuándo nota el problema?"
+   },
+   {
+    "start": 16.9,
+    "role": "caller",
+    "text": "Bueno, es, en realidad, me percaté de ello desde esta mañana."
+   },
+   {
+    "start": 21.94,
+    "role": "agent",
+    "text": "Entiendo.  ¿El aire sigue funcionando, o dejó de enfriar por completo?"
+   },
+   {
+    "start": 27,
+    "role": "caller",
+    "text": "Pues, en realidad, dejó de funcionar y mi mamá está aquí, la casa, y ya está mayor, y hace mucho calor. Pueden ayudar?"
+   },
+   {
+    "start": 33.95,
+    "role": "agent",
+    "text": "Claro, lo entiendo. Como hay una persona mayor y hace mucho calor, lo consideramos una emergencia.  Voy a marcarlo urgente y un técnico le llama en menos de treinta minutos.  ¿Me da su nombre y un número de teléfono?"
+   },
+   {
+    "start": 47.13,
+    "role": "caller",
+    "text": "Claro, mi nombre es José Hernández, Mi número de teléfono es siete trece cinco cincuenta y cinco, cero uno cincuenta."
+   },
+   {
+    "start": 54.98,
+    "role": "agent",
+    "text": "Perfecto, señor José.  ¿Me da la dirección y el código postal?"
+   },
+   {
+    "start": 59.11,
+    "role": "caller",
+    "text": "Claro, la dirección es, pues, cuatro cuarenta y cuatro, Oakholow Doctor siete setenta ochenta y cuatro."
+   },
+   {
+    "start": 68.17,
+    "role": "agent",
+    "text": "Listo.  Un técnico le va a marcar en menos de treinta minutos para coordinar la visita urgente.  Y"
+   },
+   {
+    "start": 73.47,
+    "role": "caller",
+    "text": "Gracias. ¿Cuánto cobran"
+   },
+   {
+    "start": 73.46,
+    "role": "agent",
+    "text": "recuerde, si nota algún olor a"
+   },
+   {
+    "start": 74.59,
+    "role": "caller",
+    "text": "por venir?"
+   },
+   {
+    "start": 78,
+    "role": "agent",
+    "text": "El diagnóstico cuesta ochenta y nueve dólares, pero si aprueban la reparación, se le descuenta.  Y no se cobra si solo es para cotizar un sistema nuevo."
+   },
+   {
+    "start": 87.04,
+    "role": "caller",
+    "text": "Okay, perfecto, gracias. Aquí los espero."
+   },
+   {
+    "start": 90.79,
+    "role": "agent",
+    "text": "Gracias a usted, señor José. Un técnico le llama pronto. Que tenga buena tarde."
+   }
+  ],
+  "callId": "call_709d06c21b6f2b4d33952e469d6"
+ },
+ "hvac-y-plomeria-en": {
+  "src": "/audio/hvac-y-plomeria-en.m4a",
+  "duration": 89.9,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Thanks for calling Polar Air Heating & Cooling. What's going on with your system?"
+   },
+   {
+    "start": 5.36,
+    "role": "caller",
+    "text": "Yeah. I'm thinking about replacing my AC. Do you guys do estimates for a new system?"
+   },
+   {
+    "start": 10.73,
+    "role": "agent",
+    "text": "Yep, we do free estimates.  Want to set up a time for someone to come take a look?"
+   },
+   {
+    "start": 16.17,
+    "role": "caller",
+    "text": "Oh, perfect. How soon could someone get out here?"
+   },
+   {
+    "start": 19.84,
+    "role": "agent",
+    "text": "Earliest is tomorrow morning or Saturday afternoon.  Both are pretty open right now.  Which one works better for you?"
+   },
+   {
+    "start": 27.31,
+    "role": "caller",
+    "text": "Tomorrow morning works. What time are you thinking?"
+   },
+   {
+    "start": 30.48,
+    "role": "agent",
+    "text": "Earliest is 7, or 9.  Mornings book up fast, so I'd grab one of those.  Which one works better?"
+   },
+   {
+    "start": 37.03,
+    "role": "caller",
+    "text": "Let's do nine."
+   },
+   {
+    "start": 38.62,
+    "role": "agent",
+    "text": "Okay, 9 tomorrow morning.   I just need your name and a callback number to lock it in."
+   },
+   {
+    "start": 44.04,
+    "role": "caller",
+    "text": "Yeah. It's Brian Cooper. And my number is seven one three five five five zero one five one."
+   },
+   {
+    "start": 50.51,
+    "role": "agent",
+    "text": "Got it, Brian.  You're all set for 9 tomorrow morning.  You'll get a confirmation text soon.  Anything else I can help with?"
+   },
+   {
+    "start": 58.91,
+    "role": "caller",
+    "text": "Yeah. Actually, do you guys do regular AC tune ups too?"
+   },
+   {
+    "start": 62.98,
+    "role": "agent",
+    "text": "We sure do.  They're a hundred twenty-nine dollars.  Want to add one for another day, or just keep the estimate for now?"
+   },
+   {
+    "start": 70.51,
+    "role": "caller",
+    "text": "Let's just keep the estimate for now. I've got a rental house with an older unit, I might call back about a tune up for that one."
+   },
+   {
+    "start": 78.45,
+    "role": "agent",
+    "text": "Sounds good. Just give us a call when you're ready.   We'll see you tomorrow at nine for the estimate.   Have a great day, Brian!"
+   },
+   {
+    "start": 85.63,
+    "role": "caller",
+    "text": "Thanks. You too."
+   },
+   {
+    "start": 86.57,
+    "role": "caller",
+    "text": "Bye."
+   },
+   {
+    "start": 88.28,
+    "role": "agent",
+    "text": "Bye, Brian. Take care."
+   }
+  ],
+  "callId": "call_27b1d5bee4c3062c8b317a3d8b4"
+ },
+ "clinicas-dentales-es": {
+  "src": "/audio/clinicas-dentales-es.m4a",
+  "duration": 83.5,
+  "transcript": [
+   {
+    "start": 0.58,
+    "role": "agent",
+    "text": "Sonrisa Dental Care, ¿en qué le puedo ayudar?"
+   },
+   {
+    "start": 4.3,
+    "role": "caller",
+    "text": "Hola, ¿cómo estás?"
+   },
+   {
+    "start": 5.34,
+    "role": "caller",
+    "text": "Mira, lo que sucede es que me está doliendo mucho una muela desde el día de ayer."
+   },
+   {
+    "start": 10.56,
+    "role": "agent",
+    "text": "Uy, eso suena incómodo.  ¿Tiene hinchazón, o le cuesta tragar o respirar, o solo le duele?"
+   },
+   {
+    "start": 17.44,
+    "role": "caller",
+    "text": "Bueno, en realidad, solamente me duele, pero sí"
+   },
+   {
+    "start": 23.91,
+    "role": "agent",
+    "text": "Entiendo.  Le puedo dar cita para mañana jueves temprano, o si prefiere, este sábado en la mañana.  ¿Cuál le queda mejor?"
+   },
+   {
+    "start": 31.64,
+    "role": "caller",
+    "text": "Mañana jueves temprano."
+   },
+   {
+    "start": 34.39,
+    "role": "agent",
+    "text": "Perfecto, mañana a las ocho o a las nueve.  ¿Cuál le queda mejor?"
+   },
+   {
+    "start": 38.22,
+    "role": "caller",
+    "text": "A las ocho:cero ¿Aceptan Medicaid?"
+   },
+   {
+    "start": 41.84,
+    "role": "agent",
+    "text": "Sí, aceptamos Medicaid para niños.   ¿La cita es para usted o para un menor?"
+   },
+   {
+    "start": 46.99,
+    "role": "caller",
+    "text": "No, es para mí."
+   },
+   {
+    "start": 49.54,
+    "role": "agent",
+    "text": "Ah, vale. Para adultos no aceptamos Medicaid, pero tenemos un paquete para nuevos pacientes: examen, limpieza y radiografías por setenta y nueve dólares.  ¿Le reservo la cita a las ocho de mañana?"
+   },
+   {
+    "start": 61.63,
+    "role": "caller",
+    "text": "Sí, está bien, por favor."
+   },
+   {
+    "start": 64.1,
+    "role": "agent",
+    "text": "Listo, ya quedó para mañana a las ocho.   ¿Me dice su nombre y un número de teléfono?"
+   },
+   {
+    "start": 68.67,
+    "role": "caller",
+    "text": "Claro, es Nelson Torres, mi número de es siete trece cinco cincuenta y cinco, cero uno cincuenta y dos."
+   },
+   {
+    "start": 75.61,
+    "role": "agent",
+    "text": "Perfecto, Nelson.   Ya quedó para mañana a las ocho.   Le va a llegar un mensaje de confirmación.   Si tiene alguna duda, me avisa.   ¡Que tenga buena tarde!"
+   }
+  ],
+  "callId": "call_99f1d78dd532d8305c0f907ad0c"
+ },
+ "clinicas-dentales-en": {
+  "src": "/audio/clinicas-dentales-en.m4a",
+  "duration": 98.1,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Bright Smile Dental Care, how can I help you today?"
+   },
+   {
+    "start": 4.96,
+    "role": "caller",
+    "text": "Hey. Yeah. I was looking to get my teeth whitened."
+   },
+   {
+    "start": 8.11,
+    "role": "agent",
+    "text": "Sure.  Are you hoping to come in this week, or is next week better?"
+   },
+   {
+    "start": 12.72,
+    "role": "caller",
+    "text": "Next week works better."
+   },
+   {
+    "start": 14.97,
+    "role": "agent",
+    "text": "Okay.  Do you prefer early in the week or later?"
+   },
+   {
+    "start": 19.15,
+    "role": "caller",
+    "text": "Early is probably better, like Monday or Tuesday."
+   },
+   {
+    "start": 23,
+    "role": "agent",
+    "text": "Mondays and Tuesdays book up fast, so I'd try Tuesday.  Want me to check for an 8 or 9 AM slot?"
+   },
+   {
+    "start": 30.11,
+    "role": "caller",
+    "text": "Yeah. Eight or nine sounds good."
+   },
+   {
+    "start": 32.55,
+    "role": "agent",
+    "text": "Okay.  I can hold a spot for you Tuesday at 8 or 9 AM.  Which one works best?"
+   },
+   {
+    "start": 38.12,
+    "role": "caller",
+    "text": "Let's do nine."
+   },
+   {
+    "start": 39.73,
+    "role": "agent",
+    "text": "Perfect.  Tuesday at 9 AM for whitening.  Can I get your name and a phone number to confirm?"
+   },
+   {
+    "start": 45.69,
+    "role": "caller",
+    "text": "Sure. It's Kevin Turner. And my number is seven one three five five five zero one five three."
+   },
+   {
+    "start": 52.47,
+    "role": "agent",
+    "text": "Thanks, Kevin.   You're all set for Tuesday at 9 AM.   You'll get a confirmation text soon.   Anything else I can help with?"
+   },
+   {
+    "start": 60.26,
+    "role": "caller",
+    "text": "Yeah. Should I get a cleaning first?"
+   },
+   {
+    "start": 62.07,
+    "role": "caller",
+    "text": "Haven't been in for a couple years."
+   },
+   {
+    "start": 67.1,
+    "role": "agent",
+    "text": "Yeah, definitely do a cleaning first.  Whitening works best on freshly cleaned teeth, and you'll get better results if it's been a while.  Want me to add that to your Tuesday appointment?"
+   },
+   {
+    "start": 77.31,
+    "role": "caller",
+    "text": "Yeah. Let's do that. Go ahead and add the cleaning."
+   },
+   {
+    "start": 80.5,
+    "role": "agent",
+    "text": "Okay.  I'll put you down for a cleaning and whitening on Tuesday at 9 AM.  You'll be all set.  You'll get a confirmation text soon.  Thanks for calling, Kevin.  Have a great day."
+   },
+   {
+    "start": 91.77,
+    "role": "caller",
+    "text": "Awesome. Thanks so much."
+   },
+   {
+    "start": 92.95,
+    "role": "caller",
+    "text": "Bye."
+   },
+   {
+    "start": 94.61,
+    "role": "agent",
+    "text": "Thanks, Kevin. See you Tuesday at 9. Have a great day!"
+   }
+  ],
+  "callId": "call_98cbad30ccf348693f5759032ac"
+ },
+ "talleres-es": {
+  "src": "/audio/talleres-es.m4a",
+  "duration": 88.9,
+  "transcript": [
+   {
+    "start": 0.64,
+    "role": "agent",
+    "text": "Torque Auto Repair, ¿qué le está pasando a su carro?"
+   },
+   {
+    "start": 3.92,
+    "role": "caller",
+    "text": "Hola, buenas tardes. Lo que sucede es que iba manejando, iba conduciendo, y la luz del se me prendió"
+   },
+   {
+    "start": 12.84,
+    "role": "agent",
+    "text": "Claro.  ¿La luz del check engine, verdad?  ¿El carro sigue"
+   },
+   {
+    "start": 16.11,
+    "role": "caller",
+    "text": "Correcto."
+   },
+   {
+    "start": 15.83,
+    "role": "agent",
+    "text": "funcionando bien o notó algún ruido o pérdida de potencia?"
+   },
+   {
+    "start": 20.62,
+    "role": "caller",
+    "text": "En realidad, sí, perdió potencia. Es un Honda Civic del dos mil dieciocho."
+   },
+   {
+    "start": 25.41,
+    "role": "agent",
+    "text": "Entiendo, eso sí lo mejor es revisarlo pronto.  El diagnóstico del check engine cuesta noventa y cinco dólares, y si hace la reparación aquí, se descuenta.  ¿Prefiere traerlo mañana temprano o el viernes?"
+   },
+   {
+    "start": 37.07,
+    "role": "caller",
+    "text": "Sí, mañana temprano. Necesito el carro para ir a a chambear."
+   },
+   {
+    "start": 41.9,
+    "role": "agent",
+    "text": "Perfecto, puede traerlo mañana desde las siete y media.  Si llega antes de las diez, lo tenemos el mismo día.  ¿Me da su nombre y un número para avisarle cuando esté listo?"
+   },
+   {
+    "start": 51.02,
+    "role": "caller",
+    "text": "Claro, mi nombre es Luis Castillo y el número de teléfono siete trece cinco cincuenta y cinco uno cincuenta y cuatro."
+   },
+   {
+    "start": 57.96,
+    "role": "agent",
+    "text": "Gracias, Luis.  ¿Es su Honda Civic de motor regular o turbo?  Y solo para confirmar,"
+   },
+   {
+    "start": 63.05,
+    "role": "caller",
+    "text": "Es turbo."
+   },
+   {
+    "start": 62.88,
+    "role": "agent",
+    "text": "¿mañana lo trae por la mañana para revisar la luz del check engine y la pérdida de potencia, verdad?"
+   },
+   {
+    "start": 68.45,
+    "role": "caller",
+    "text": "Sí, correcto."
+   },
+   {
+    "start": 69.17,
+    "role": "caller",
+    "text": "mañana en la mañana."
+   },
+   {
+    "start": 71.16,
+    "role": "agent",
+    "text": "Listo, Luis.  Lo esperamos mañana temprano para revisar su Civic turbo.  Le mandamos un mensaje cuando esté listo.  ¿Quiere que le mande la dirección por texto?"
+   },
+   {
+    "start": 80.64,
+    "role": "caller",
+    "text": "No, o sea, sí está bien, yo tengo la dirección. Muchas gracias."
+   },
+   {
+    "start": 84.17,
+    "role": "agent",
+    "text": "Listo, Luis. Lo esperamos mañana. Que tenga buena tarde y buen trabajo. Hasta luego."
+   }
+  ],
+  "callId": "call_ad4ad21afd7f9cce3fbcaa4e62b"
+ },
+ "talleres-en": {
+  "src": "/audio/talleres-en.m4a",
+  "duration": 84.4,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Torque Auto Repair, what's going on with your vehicle?"
+   },
+   {
+    "start": 4.64,
+    "role": "caller",
+    "text": "Yeah. I just need to get my state inspection done."
+   },
+   {
+    "start": 8.43,
+    "role": "agent",
+    "text": "Perfect, we can do a Texas state inspection for twenty-five dollars and fifty cents.  Do you want to come in tomorrow, or would Saturday work better?"
+   },
+   {
+    "start": 17.68,
+    "role": "caller",
+    "text": "Tomorrow works."
+   },
+   {
+    "start": 23.42,
+    "role": "agent",
+    "text": "Sorry, I didn't catch"
+   },
+   {
+    "start": 23.34,
+    "role": "caller",
+    "text": "Oh, and I'm due for an oil change too. Can I add that on?"
+   },
+   {
+    "start": 28.05,
+    "role": "agent",
+    "text": "Sure, you can add an oil change.  Do you want conventional or synthetic?"
+   },
+   {
+    "start": 33.02,
+    "role": "caller",
+    "text": "Synthetic, please."
+   },
+   {
+    "start": 34.51,
+    "role": "caller",
+    "text": "is that?"
+   },
+   {
+    "start": 35.8,
+    "role": "agent",
+    "text": "Synthetic is seventy-nine dollars.  With the inspection, that brings it to about a hundred and five dollars total.  What time tomorrow works for you — morning or afternoon?"
+   },
+   {
+    "start": 45.85,
+    "role": "caller",
+    "text": "Morning's better."
+   },
+   {
+    "start": 47.22,
+    "role": "caller",
+    "text": "come in before ten, can I just wait there while you do it?"
+   },
+   {
+    "start": 50.61,
+    "role": "agent",
+    "text": "Yep, if you get here before ten, you can usually wait while we do both.  It usually takes about an hour.  Can I get your name and a good number to text you a confirmation?"
+   },
+   {
+    "start": 59.91,
+    "role": "caller",
+    "text": "It's Kevin Walsh and my number is seven one three five five five zero one five five."
+   },
+   {
+    "start": 66.7,
+    "role": "agent",
+    "text": "Got it, Kevin.  You're all set for the state inspection and synthetic oil change tomorrow morning.  You'll get a confirmation text shortly.  Just bring your car in before ten, and we'll take care of you.  See you then!"
+   },
+   {
+    "start": 78.96,
+    "role": "caller",
+    "text": "Awesome. Thanks. Bye."
+   },
+   {
+    "start": 81.25,
+    "role": "agent",
+    "text": "You're welcome, Kevin. Have a good one, see you tomorrow!"
+   }
+  ],
+  "callId": "call_9cf4075f773d9d58874a3d454f2"
+ },
+ "bienes-raices-es": {
+  "src": "/audio/bienes-raices-es.m4a",
+  "duration": 115.9,
+  "transcript": [
+   {
+    "start": 0.49,
+    "role": "agent",
+    "text": "Casa Propia Realty. ¿Está buscando comprar, vender o rentar?"
+   },
+   {
+    "start": 4.77,
+    "role": "caller",
+    "text": "Hola, buenas tardes. Pues, en realidad, con mi esposa tenemos el primera casa, pero nos gustaría por el área de Katy."
+   },
+   {
+    "start": 14.15,
+    "role": "agent",
+    "text": "Perfecto, entonces están buscando comprar en Katy.  ¿Ya están preaprobados para un préstamo, o prefieren que les conecte con un asesor de crédito?"
+   },
+   {
+    "start": 23.39,
+    "role": "caller",
+    "text": "Ah, pues, revisar las opciones que tú nos digas."
+   },
+   {
+    "start": 28.24,
+    "role": "agent",
+    "text": "Claro.  ¿Me podría decir más o menos su presupuesto y cuántas recámaras buscan?  Así le doy opciones más precisas en Katy."
+   },
+   {
+    "start": 34.48,
+    "role": "caller",
+    "text": "Presupuesto, unos trescientos coma cero dólares, recámaras, pues, en realidad, no no no tengo presente ese dato."
+   },
+   {
+    "start": 42.86,
+    "role": "agent",
+    "text": "No se preocupe.  Con trescientos mil hay buenas opciones en Katy.  ¿Prefieren casas nuevas o usadas?  ¿Y cuándo les gustaría mudarse?"
+   },
+   {
+    "start": 50.7,
+    "role": "caller",
+    "text": "Bueno, pues, en realidad, nos gustaría una casa nueva, de ser posible, y mudarnos, la verdad, en quince días o en veinte, a más tardar."
+   },
+   {
+    "start": 59.86,
+    "role": "agent",
+    "text": "Perfecto, casa nueva en Katy y en unos dos o tres semanas.   ¿Me da su nombre y un número de teléfono para que un agente le muestre opciones?"
+   },
+   {
+    "start": 67.01,
+    "role": "caller",
+    "text": "Claro. Mi nombre es Juan Morales. El número de teléfono es siete trece cinco cincuenta y cinco, cero uno cincuenta y"
+   },
+   {
+    "start": 76.59,
+    "role": "agent",
+    "text": "Gracias, Juan.   Le confirmo: casa nueva en Katy, trescientos mil, y mudanza en dos o tres semanas.   Un agente le va a llamar hoy mismo para mostrarle opciones.   ¿Quiere que le mandemos la dirección de la oficina por mensaje de texto?"
+   },
+   {
+    "start": 90.61,
+    "role": "caller",
+    "text": "Sí, me gustaría visitarlos, estaría"
+   },
+   {
+    "start": 96.03,
+    "role": "agent",
+    "text": "Perfecto, Juan.   ¿Prefiere venir este sábado o el lunes?   Ambos días tenemos gente disponible."
+   },
+   {
+    "start": 102.14,
+    "role": "caller",
+    "text": "El sábado en la mañana estaría bien."
+   },
+   {
+    "start": 106.2,
+    "role": "agent",
+    "text": "Listo, Juan. Lo esperamos este sábado en la mañana en la oficina de Mason Road. Le mando la dirección por mensaje de texto. ¡Gracias por llamar y que tenga una excelente tarde!"
+   }
+  ],
+  "callId": "call_e3f90de15642716f8f0d48aa1d7"
+ },
+ "bienes-raices-en": {
+  "src": "/audio/bienes-raices-en.m4a",
+  "duration": 66.2,
+  "transcript": [
+   {
+    "start": 0.4,
+    "role": "agent",
+    "text": "Front Porch Realty. Are you looking to buy, sell or rent?"
+   },
+   {
+    "start": 4.86,
+    "role": "caller",
+    "text": "Yeah. I'm looking to rent."
+   },
+   {
+    "start": 6.83,
+    "role": "agent",
+    "text": "Great.  What's your budget, and what area are you looking in?"
+   },
+   {
+    "start": 11.48,
+    "role": "caller",
+    "text": "I'd like to stay under twenty four hundred a month, and we're looking in Cypress."
+   },
+   {
+    "start": 15.9,
+    "role": "agent",
+    "text": "Okay, under twenty-four hundred in Cypress.  When are you hoping to move in?"
+   },
+   {
+    "start": 21.01,
+    "role": "caller",
+    "text": "Our lease ends in about six weeks, so we're hoping to move around then."
+   },
+   {
+    "start": 25.27,
+    "role": "agent",
+    "text": "Okay, that gives us some time.  Can I get your name and the best number for the leasing agent to reach you?"
+   },
+   {
+    "start": 31.82,
+    "role": "caller",
+    "text": "Yeah. It's Daniel Reed. And my number is seven one three five five five zero one five seven."
+   },
+   {
+    "start": 38.41,
+    "role": "agent",
+    "text": "Thanks, Daniel.  I've got you down for Cypress, under twenty-four hundred, moving in about six weeks out.  The leasing agent will call you today at seven one three, five five five, zero one five seven.  Anything else you want them to know?"
+   },
+   {
+    "start": 52.32,
+    "role": "caller",
+    "text": "Yeah. We have a medium sized dog, so it needs to be pet friendly."
+   },
+   {
+    "start": 55.59,
+    "role": "caller",
+    "text": "And we're hoping for three bedrooms if possible."
+   },
+   {
+    "start": 58.47,
+    "role": "agent",
+    "text": "Got it, pet-friendly and three bedrooms if possible.  The leasing agent will have all that and reach out today.  Thanks for calling, Daniel.  Have a good one."
+   }
+  ],
+  "callId": "call_2358d8324c42c0d203a2e0f8b60"
+ }
+}

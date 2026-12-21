@@ -1,0 +1,1715 @@
+{
+  "_meta": {
+    "fuente": "PENDIENTE DE REVISIÓN — traducción al inglés generada a partir de es.json (la fuente de verdad).",
+    "todo": "Everything in [brackets] is pending data (TODO: real data)."
+  },
+  "header": {
+    "logo": "Inmotion",
+    "menu": [
+      {
+        "texto": "Services",
+        "megamenu": "soluciones"
+      },
+      {
+        "texto": "Inmotion Voice",
+        "destino": "/inmotion-voice"
+      },
+      {
+        "texto": "Pricing",
+        "destino": "/inmotion-voice#planes"
+      },
+      {
+        "texto": "Industries",
+        "destino": "/industrias"
+      },
+      {
+        "texto": "Projects",
+        "destino": "/proyectos"
+      },
+      {
+        "texto": "About",
+        "destino": "/estudio"
+      }
+    ],
+    "idioma": {
+      "es": "ES",
+      "en": "EN"
+    },
+    "cta": {
+      "texto": "Hear it live",
+      "destino": "/#demo"
+    }
+  },
+  "megamenu": {
+    "soluciones": {
+      "items": [
+        {
+          "numero": "01",
+          "titulo": "Websites",
+          "descripcion": "Sites that turn visits into calls.",
+          "destino": "/soluciones/paginas-web"
+        },
+        {
+          "numero": "02",
+          "titulo": "Custom development",
+          "descripcion": "CRM, apps and automations built your way.",
+          "destino": "/soluciones/desarrollo-a-la-medida"
+        },
+        {
+          "numero": "03",
+          "titulo": "Branding",
+          "descripcion": "A brand people remember, and hear.",
+          "destino": "/soluciones/branding"
+        },
+        {
+          "numero": "04",
+          "titulo": "Digital marketing",
+          "descripcion": "SEO and ads that make your phone ring.",
+          "destino": "/soluciones/marketing-digital"
+        }
+      ],
+      "destacado": {
+        "titulo": "Inmotion Voice",
+        "texto": "Your new best employee.",
+        "cta": "Hear it ▶",
+        "destino": "/inmotion-voice"
+      }
+    }
+  },
+  "footer": {
+    "bloque_grande": {
+      "titulo": "Never miss another call.",
+      "cta": "Get Inmotion Voice",
+      "destino": "/contacto"
+    },
+    "frase_marca": "Inmotion Voice answers, books and sells for your business, 24/7.",
+    "columnas": [
+      {
+        "titulo": "Product",
+        "links": [
+          {
+            "texto": "Inmotion Voice",
+            "destino": "/inmotion-voice"
+          },
+          {
+            "texto": "Plans",
+            "destino": "/inmotion-voice#planes"
+          },
+          {
+            "texto": "Hear demos",
+            "destino": "/inmotion-voice#demos"
+          },
+          {
+            "texto": "ROI calculator",
+            "destino": "/#roi"
+          }
+        ]
+      },
+      {
+        "titulo": "Services",
+        "links": [
+          {
+            "texto": "Websites",
+            "destino": "/soluciones/paginas-web"
+          },
+          {
+            "texto": "Custom development",
+            "destino": "/soluciones/desarrollo-a-la-medida"
+          },
+          {
+            "texto": "Branding",
+            "destino": "/soluciones/branding"
+          },
+          {
+            "texto": "Digital marketing",
+            "destino": "/soluciones/marketing-digital"
+          }
+        ]
+      },
+      {
+        "titulo": "Industries",
+        "links": [
+          {
+            "texto": "Restaurants",
+            "destino": "/industrias/restaurantes"
+          },
+          {
+            "texto": "Barbershops and salons",
+            "destino": "/industrias/barberias-y-salones"
+          },
+          {
+            "texto": "Accountants",
+            "destino": "/industrias/contadores"
+          },
+          {
+            "texto": "Law firms",
+            "destino": "/industrias/abogados"
+          },
+          {
+            "texto": "HVAC and plumbing",
+            "destino": "/industrias/hvac-y-plomeria"
+          },
+          {
+            "texto": "Dental clinics",
+            "destino": "/industrias/clinicas-dentales"
+          },
+          {
+            "texto": "Auto repair",
+            "destino": "/industrias/talleres"
+          },
+          {
+            "texto": "Real estate",
+            "destino": "/industrias/bienes-raices"
+          }
+        ]
+      },
+      {
+        "titulo": "Company",
+        "links": [
+          {
+            "texto": "Projects",
+            "destino": "/proyectos"
+          },
+          {
+            "texto": "Method",
+            "destino": "/metodo"
+          },
+          {
+            "texto": "About",
+            "destino": "/estudio"
+          },
+          {
+            "texto": "Contact",
+            "destino": "/contacto"
+          }
+        ]
+      }
+    ],
+    "newsletter": {
+      "texto": "Ideas to stop losing customers. Once a month, no noise.",
+      "placeholder": "Your email",
+      "boton": "Subscribe",
+      "exito": "Done. You'll get the next issue."
+    },
+    "contacto": {
+      "email": "inmotionteam01@gmail.com",
+      "telefono": "(281) 200-8999",
+      "paises": "Houston, Texas"
+    },
+    "legal": {
+      "copyright": "© 2026 Inmotion",
+      "links": [
+        "Privacy",
+        "Terms",
+        "Call recording notice",
+        "Cookies"
+      ]
+    }
+  },
+  "microcopy": {
+    "boton_flotante": "Talk to sales",
+    "reproductor": {
+      "play": "Listen",
+      "pause": "Pause",
+      "es": "Español",
+      "en": "English",
+      "transcripcion": "View transcript",
+      "etiqueta": "Real call",
+      "siguiente": "Up next",
+      "de": "of"
+    },
+    "carga": "Picking up your first call…",
+    "404": {
+      "titulo": "This page stopped moving.",
+      "cta": "Back to home"
+    },
+    "form_exito": "Got it. We're already in motion.",
+    "form_error": "Something went wrong. Try again or message us on WhatsApp.",
+    "cookies": {
+      "texto": "We use cookies to make everything work better.",
+      "aceptar": "Accept",
+      "configurar": "Settings"
+    }
+  },
+  "ui": {
+    "_nota": "Technical UI microcopy (not in the copy document).",
+    "menu_abrir": "Open menu",
+    "menu_cerrar": "Close menu",
+    "cerrar": "Close",
+    "bajar": "Go to the next section",
+    "subir": "Back to top",
+    "arrastrar": "Drag",
+    "whatsapp_qr": "Scan the code to message us on WhatsApp.",
+    "whatsapp_abrir": "Open WhatsApp",
+    "whatsapp_titulo": "WhatsApp",
+    "idioma": "Language",
+    "anterior": "Previous",
+    "siguiente": "Next",
+    "ir_al_contenido": "Skip to content",
+    "pagar": "Pay",
+    "sitio": "Visit site",
+    "agente": "Agent",
+    "cliente": "Caller",
+    "cargando_audio": "Loading audio…",
+    "posicion": "Audio position",
+    "chat_placeholder": "Type your message…",
+    "chat_bienvenida": "Hi, I'm with the Inmotion sales team. Want help choosing the right Inmotion Voice plan for your business?",
+    "chat_error": "Something went wrong. Call us at (281) 200-8999 or email inmotionteam01@gmail.com.",
+    "chat_enviar": "Send",
+    "chat_titulo": "Inmotion Sales"
+  },
+  "faq": {
+    "eyebrow": "( What people ask )",
+    "items": [
+      {
+        "pregunta": "Does it sound like a robot?",
+        "respuesta": "No. It speaks naturally, handles interruptions and switches language when your caller does. Listen to the recordings above and judge for yourself."
+      },
+      {
+        "pregunta": "Can I keep my number?",
+        "respuesta": "Yes. We forward your calls to Inmotion Voice whenever you want: always, after hours, or when you don't pick up."
+      },
+      {
+        "pregunta": "Do I need to have a CRM?",
+        "respuesta": "No. Inmotion Voice comes with our own CRM, where every contact is stored with their calls, recordings, summaries and appointments. If you already use one (HubSpot, Salesforce, GoHighLevel or another), we integrate it so everything lands there."
+      },
+      {
+        "pregunta": "What if it doesn't know an answer?",
+        "respuesta": "It takes the details, tells the caller someone will call back and alerts you right away. If it's urgent, it transfers the call to you."
+      },
+      {
+        "pregunta": "Can I listen to the calls?",
+        "respuesta": "Yes. Every call is recorded and transcribed, with a summary of what happened."
+      },
+      {
+        "pregunta": "How long does setup take?",
+        "respuesta": "Just a few days from the moment you share your business information."
+      },
+      {
+        "pregunta": "Is there a contract?",
+        "respuesta": "No long contracts. You pay month to month and cancel anytime."
+      },
+      {
+        "pregunta": "What if I go over my plan's minutes?",
+        "respuesta": "We never stop answering. If you get close to the limit we let you know, and if you need it you can move to the 1,000-minute plan or a custom one."
+      },
+      {
+        "pregunta": "Is my data, and my customers' data, safe?",
+        "respuesta": "Yes. Your information is yours, it's stored encrypted and it's never used for anything other than serving your customers."
+      }
+    ]
+  },
+  "home": {
+    "seo": {
+      "title": "Inmotion Voice | 24/7 bilingual AI receptionist for your business",
+      "description": "Meet your new best employee: it answers every call, books appointments, takes orders and keeps you posted. English and Spanish, 24/7. Hear real calls."
+    },
+    "hero": {
+      "eyebrow": "( Inmotion Voice )",
+      "h1": "Meet your new best employee.",
+      "sub": "It answers every call in seconds, books appointments, takes orders and tells you everything. It never takes a break, never calls in sick, and speaks English and Spanish.",
+      "cta_primario": {
+        "texto": "Hear it in action ▶",
+        "destino": "#demo"
+      },
+      "cta_secundario": {
+        "texto": "See pricing",
+        "destino": "#planes"
+      },
+      "nota": "Live in just a few days · No long contracts · From USD 450/mo",
+      "demo": {
+        "en_vivo": "Real calls · 8 industries",
+        "chip": "In action · Dental clinic",
+        "nombre": "Dental clinics",
+        "linea": "Booked a whitening · Offered time slots · Confirmed the visit",
+        "cta": "Hear all 8 use cases ▶"
+      },
+      "crm": "Comes with our own CRM, or we plug into yours"
+    },
+    "problema": {
+      "eyebrow": "( The problem )",
+      "h2": "Every call you miss is a customer your competitor gets.",
+      "texto": "Nobody leaves voicemails anymore. When no one picks up, the caller hangs up and dials the next business on the list: at rush hour, at night, on weekends, or while you're with another customer.",
+      "cifras": [
+        {
+          "valor": "62%",
+          "etiqueta": "of calls to small businesses go unanswered"
+        },
+        {
+          "valor": "[85%]",
+          "etiqueta": "of callers who can't get through never call back [verify source]"
+        },
+        {
+          "valor": "24/7",
+          "etiqueta": "is your new employee's schedule"
+        }
+      ],
+      "fuente": "BrightLocal, 2025"
+    },
+    "demo": {
+      "eyebrow": "( Listen )",
+      "h2": "Don't take our word for it. Listen.",
+      "sub": "Real calls across 8 industries. Pick yours and switch between English and Spanish.",
+      "pestanas": [
+        "Restaurants",
+        "Barbershops",
+        "Accountants",
+        "Law firms",
+        "HVAC",
+        "Dental clinics",
+        "Auto repair",
+        "Real estate"
+      ],
+      "en_llamada": "On a call",
+      "cta": "Hear all 8 use cases ▶",
+      "casos": {
+        "eyebrow": "( Use cases · Real calls )",
+        "h2": "Hear how it answers in your industry.",
+        "sub": "8 calls recorded start to finish, in English and Spanish. Pick your industry and press play: when one ends, the next one starts."
+      }
+    },
+    "resultados": {
+      "eyebrow": "( Results )",
+      "h2": "What changes from day one.",
+      "garantias": [
+        {
+          "valor": "100%",
+          "etiqueta": "of calls answered, even when several come in at once"
+        },
+        {
+          "valor": "0",
+          "etiqueta": "customers lost to voicemail"
+        },
+        {
+          "valor": "24/7",
+          "etiqueta": "including nights, weekends and holidays"
+        },
+        {
+          "valor": "2",
+          "etiqueta": "languages on every call, at no extra cost"
+        }
+      ],
+      "reporte": {
+        "titulo": "Your weekly summary",
+        "nota": "Illustrative example for a service business.",
+        "total_label": "Calls answered",
+        "total": "142",
+        "dias": [
+          "M",
+          "T",
+          "W",
+          "T",
+          "F",
+          "S",
+          "S"
+        ],
+        "barras": [
+          18,
+          24,
+          21,
+          27,
+          26,
+          16,
+          10
+        ],
+        "filas": [
+          {
+            "etiqueta": "After hours",
+            "valor": "51"
+          },
+          {
+            "etiqueta": "Appointments booked",
+            "valor": "38"
+          },
+          {
+            "etiqueta": "Transferred to your team",
+            "valor": "6"
+          }
+        ],
+        "ultima": "New booking: dental cleaning, Thursday 10:30 a.m. Confirmed by text.",
+        "hace": "4 min ago"
+      },
+      "caso": {
+        "eyebrow": "( Real case · Houston, TX )",
+        "nombre": "Blades Vision",
+        "linea": "From invisible to page 1 on Google in 60 days. More visibility brings more calls, and with Inmotion Voice none go unanswered.",
+        "cta": "See the case",
+        "destino": "/proyectos/blades-vision"
+      },
+      "items": [
+        {
+          "cita": "[Real quote]",
+          "nombre": "[Name]",
+          "cargo": "[Title]",
+          "empresa": "[Company]"
+        }
+      ]
+    },
+    "proyectos": {
+      "eyebrow": "( Selected work )",
+      "h2": "Beyond answering calls, we build what your business needs to grow.",
+      "items": [
+        {
+          "nombre": "Blades Vision",
+          "linea": "From invisible to page 1 in 60 days.",
+          "etiquetas": [
+            "Website",
+            "Local SEO"
+          ],
+          "destino": "/proyectos/blades-vision",
+          "url_externa": "https://www.bladesvision.com"
+        },
+        {
+          "nombre": "KKD Avenue",
+          "linea": "A retail brand ready to grow from day one.",
+          "etiquetas": [
+            "Website",
+            "SEO",
+            "Strategy"
+          ],
+          "destino": "/proyectos/kkd-avenue",
+          "url_externa": "https://www.kkdavenuehtx.com"
+        }
+      ],
+      "cta": {
+        "texto": "See all projects",
+        "destino": "/proyectos"
+      }
+    },
+    "industrias": {
+      "eyebrow": "( Industries )",
+      "h2": "Trained for your industry from day one.",
+      "sub": "Pick yours and see what your new employee would do.",
+      "item_final": {
+        "texto": "Another industry →",
+        "destino": "/contacto"
+      }
+    },
+    "servicios": {
+      "eyebrow": "( Beyond the phone )",
+      "h2": "When you're ready to grow more, we build the rest too.",
+      "items": [
+        {
+          "numero": "01",
+          "titulo": "Websites",
+          "texto": "Your website brings customers in. Inmotion Voice answers when they call.",
+          "destino": "/soluciones/paginas-web"
+        },
+        {
+          "numero": "02",
+          "titulo": "Custom development",
+          "texto": "CRMs, apps and automations where every call logs itself.",
+          "destino": "/soluciones/desarrollo-a-la-medida"
+        },
+        {
+          "numero": "03",
+          "titulo": "Branding",
+          "texto": "A brand people remember, that sounds the same on every call.",
+          "destino": "/soluciones/branding"
+        },
+        {
+          "numero": "04",
+          "titulo": "Digital marketing",
+          "texto": "SEO and ads that make your phone ring. And every call gets answered.",
+          "destino": "/soluciones/marketing-digital"
+        }
+      ]
+    },
+    "cta_final": {
+      "h2": "Your phone, in motion 24/7.",
+      "sub": "In 15 minutes we'll show you how Inmotion Voice would sound answering for your business.",
+      "cta_primario": {
+        "texto": "Get my AI employee",
+        "destino": "/contacto?necesidad=voice"
+      },
+      "cta_secundario": {
+        "texto": "Call us: (281) 200-8999",
+        "destino": "tel:+12812008999"
+      }
+    }
+  },
+  "industrias": {
+    "seo": {
+      "title": "AI Receptionist by Industry | Inmotion Voice",
+      "description": "Inmotion Voice comes trained for 8 industries: restaurants, salons, accountants, law firms, HVAC, dental offices, auto repair and real estate. Hear real calls."
+    },
+    "hero": {
+      "eyebrow": "( Industries )",
+      "h1": "Every industry has its rhythm. Our technology already knows it.",
+      "sub": "AI agents and software trained on the real processes of each business."
+    },
+    "tarjeta_final": {
+      "texto": "Don't see your industry? No two brands are alike: we build it to fit you.",
+      "destino": "/contacto"
+    }
+  },
+  "industria": {
+    "hero": {
+      "eyebrow": "( Industries · {nombre} )",
+      "cta": {
+        "texto": "I want this for my business",
+        "destino": "/contacto?industria={slug}"
+      }
+    },
+    "demo": {
+      "h2": "Hear it in action.",
+      "sub": "A real call with your future AI employee. Switch between English and Spanish.",
+      "tarjeta_titulo": "What the agent did."
+    },
+    "mas_alla": {
+      "h2": "Beyond the phone."
+    },
+    "cierre": {
+      "cta": "I want this for my business"
+    },
+    "roi": {
+      "eyebrow": "( The math )",
+      "cta": "Run your numbers",
+      "destino": "/#roi"
+    },
+    "planes_h2": "Choose how to start."
+  },
+  "industrias_data": {
+    "restaurantes": {
+      "nombre": "Restaurants",
+      "h1": "Your kitchen never stops. Neither does your phone.",
+      "sub": "Reservations, takeout orders, menu and allergy questions, handled while your team serves the floor.",
+      "lo_que_hizo": [
+        "Booked a table for 4",
+        "Asked about allergies",
+        "Sent an SMS confirmation"
+      ],
+      "mas_alla": "Ordering and loyalty app, reservations dashboard and integration with your POS.",
+      "cierre": "Make your phone sell as well as your kitchen.",
+      "roi": "A table for 4 is about USD 120. Ten missed reservations a week is over USD 5,000 a month.",
+      "seo": {
+        "title": "AI Receptionist for Restaurants: Reservations & Orders 24/7 | Inmotion Voice",
+        "description": "Inmotion Voice answers your restaurant's phone 24/7: takes reservations and to-go orders, answers menu and allergy questions, in English and Spanish. From USD 450/mo."
+      }
+    },
+    "barberias-y-salones": {
+      "nombre": "Barbershops and salons",
+      "h1": "You cut. We answer.",
+      "sub": "Booking by barber or stylist, rescheduling and prices, without putting down the scissors.",
+      "lo_que_hizo": [
+        "Booked a cut and beard trim",
+        "Confirmed the price",
+        "Sent a reminder"
+      ],
+      "mas_alla": "Online booking with automatic reminders and a regulars program.",
+      "cierre": "Full calendar. Free hands.",
+      "roi": "A loyal client spends over USD 500 a year. Every call you miss could be one who never comes back.",
+      "seo": {
+        "title": "AI Receptionist for Barbershops & Salons: 24/7 Booking | Inmotion Voice",
+        "description": "Books appointments by barber or stylist, reschedules and answers pricing while you work. Bilingual and 24/7. From USD 450/mo."
+      }
+    },
+    "contadores": {
+      "nombre": "Accountants and tax prep",
+      "h1": "Tax season stops ringing on your phone.",
+      "sub": "Appointments, required documents and deadlines, sorted before the client walks in.",
+      "lo_que_hizo": [
+        "Booked a tax filing appointment",
+        "Listed the required documents",
+        "Emailed the list"
+      ],
+      "mas_alla": "Secure portal to upload documents and track the status of every return.",
+      "cierre": "Focus on the numbers.",
+      "roi": "One tax return is worth hundreds of dollars. In tax season, every missed call is a client for another accountant.",
+      "seo": {
+        "title": "AI Receptionist for Accountants & Tax Preparers | Inmotion Voice",
+        "description": "Books tax appointments, explains which documents to bring and handles tax season without missing calls. English and Spanish. From USD 450/mo."
+      }
+    },
+    "abogados": {
+      "nombre": "Law firms",
+      "h1": "Every call could be a case. Don't lose a single one.",
+      "sub": "First interview, case type and consultation booked, in full confidence.",
+      "lo_que_hizo": [
+        "Identified the case type",
+        "Took contact details",
+        "Booked an initial consultation"
+      ],
+      "mas_alla": "Case and intake CRM, hearing reminders and a client portal.",
+      "cierre": "Don't let any case end up in voicemail.",
+      "nota_legal": "The agent doesn't give legal advice; it gathers information and books with your team.",
+      "roi": "A single new case can be worth thousands. The first firm to answer usually gets the client.",
+      "seo": {
+        "title": "AI Receptionist for Law Firms: 24/7 Legal Intake | Inmotion Voice",
+        "description": "Answers every call to your firm, qualifies new cases, books consultations and transfers urgent matters. Bilingual, 24/7. From USD 450/mo."
+      }
+    },
+    "hvac-y-plomeria": {
+      "nombre": "HVAC and plumbing",
+      "h1": "Emergencies don't keep business hours. Neither does your service.",
+      "sub": "Sorts the urgency, takes the address and alerts the on-call technician, at any hour.",
+      "lo_que_hizo": [
+        "Identified the urgency",
+        "Took the address",
+        "Alerted the on-call technician"
+      ],
+      "mas_alla": "Work orders, technician dispatch and a field app.",
+      "cierre": "Every emergency handled is a customer for life.",
+      "roi": "One night-time emergency is worth hundreds of dollars. If you don't answer, your competitor gets it.",
+      "seo": {
+        "title": "AI Answering Service for HVAC & Plumbing: 24/7 Emergencies | Inmotion Voice",
+        "description": "Handles after-hours emergencies, books service calls and transfers urgent jobs to your on-call tech. English and Spanish. From USD 450/mo."
+      }
+    },
+    "clinicas-dentales": {
+      "nombre": "Dental clinics",
+      "h1": "Fewer empty chairs. More smiles.",
+      "sub": "Books, confirms and reschedules appointments, and answers insurance questions while you treat patients.",
+      "lo_que_hizo": [
+        "Booked a cleaning",
+        "Checked the insurance type",
+        "Sent a confirmation"
+      ],
+      "mas_alla": "Outbound reminders, occupancy dashboard and patient reactivation.",
+      "cierre": "A full schedule starts with a phone that answers.",
+      "roi": "A new patient is worth thousands over the years. Don't lose them to voicemail.",
+      "seo": {
+        "title": "AI Receptionist for Dental Offices: 24/7 Scheduling | Inmotion Voice",
+        "description": "Books cleanings and treatments, checks insurance and sends text confirmations. Bilingual, 24/7. From USD 450/mo."
+      }
+    },
+    "talleres": {
+      "nombre": "Auto repair shops",
+      "h1": "\"Is my car ready?\" Answered.",
+      "sub": "Vehicle status, appointments and basic quotes without interrupting your technicians.",
+      "lo_que_hizo": [
+        "Checked the work order status",
+        "Gave an estimated pickup time",
+        "Booked an oil change"
+      ],
+      "mas_alla": "Order tracking with customer alerts and history for every vehicle.",
+      "cierre": "Your technicians on the cars, not on the phone.",
+      "roi": "An average repair is worth hundreds of dollars. Answer while your hands are under the hood.",
+      "seo": {
+        "title": "AI Receptionist for Auto Repair Shops | Inmotion Voice",
+        "description": "Books service appointments, gives repair status updates and collects vehicle details while your team works. English and Spanish. From USD 450/mo."
+      }
+    },
+    "bienes-raices": {
+      "nombre": "Real estate",
+      "h1": "The first to answer gets the client.",
+      "sub": "Qualifies buyers and sellers and books showings in minutes, not days.",
+      "lo_que_hizo": [
+        "Qualified the buyer",
+        "Confirmed budget and area",
+        "Booked a showing"
+      ],
+      "mas_alla": "Real estate CRM, automatic WhatsApp follow-up and a landing page per property.",
+      "cierre": "Get there first. Every time.",
+      "roi": "One commission is worth thousands. The agent who answers first is the one who shows the property.",
+      "seo": {
+        "title": "AI Receptionist for Real Estate Agents: 24/7 Lead Capture | Inmotion Voice",
+        "description": "Answers every listing call, qualifies buyers, books showings and sends you the best leads. Bilingual, 24/7. From USD 450/mo."
+      }
+    }
+  },
+  "proyectos": {
+    "seo": {
+      "title": "Projects | Inmotion",
+      "description": "Businesses we put in motion with Inmotion Voice, websites, custom development and digital marketing."
+    },
+    "hero": {
+      "eyebrow": "( Selected work )",
+      "h1": "Brands we put in motion.",
+      "sub": "Every project starts with a real problem and ends with a result you can measure."
+    },
+    "filtros": [
+      "All",
+      "Inmotion Voice",
+      "Custom development",
+      "Websites",
+      "Digital marketing"
+    ],
+    "tarjeta": {
+      "cta": "View project"
+    }
+  },
+  "proyecto": {
+    "ficha": {
+      "cliente": "Client",
+      "industria": "Industry",
+      "servicios": "Services",
+      "duracion": "Duration"
+    },
+    "reto": {
+      "h2": "The challenge"
+    },
+    "solucion": {
+      "h2": "The solution"
+    },
+    "resultado": {
+      "h2": "The result"
+    },
+    "siguiente": "Next project →"
+  },
+  "proyectos_data": {
+    "blades-vision": {
+      "nombre": "Blades Vision",
+      "filtros": [
+        "Websites",
+        "Digital marketing"
+      ],
+      "eyebrow": "( Barbershop · Houston, TX )",
+      "h1": "From invisible to page 1 in 60 days.",
+      "ficha": {
+        "cliente": "Blades Vision",
+        "industria": "Barbershop",
+        "servicios": "Website, local SEO, Google Business",
+        "duracion": ""
+      },
+      "reto": "A Houston barbershop with loyal clients and great service, but no digital presence. Anyone searching for a barber nearby found the competition.",
+      "solucion": "A custom website, local SEO and a Google profile optimized to turn searches into appointments.",
+      "resultado": [
+        {
+          "valor": "Page 1",
+          "etiqueta": "in local Google searches"
+        },
+        {
+          "valor": "60 days",
+          "etiqueta": "after launch"
+        }
+      ],
+      "url_externa": "https://www.bladesvision.com"
+    },
+    "kkd-avenue": {
+      "nombre": "KKD Avenue",
+      "filtros": [
+        "Websites"
+      ],
+      "eyebrow": "( Retail )",
+      "h1": "A retail brand ready to grow from day one.",
+      "ficha": {
+        "cliente": "KKD Avenue",
+        "industria": "Retail",
+        "servicios": "Website, SEO, Digital strategy",
+        "duracion": ""
+      },
+      "reto": "",
+      "solucion": "Custom design aligned with the brand's identity and an SEO strategy from launch.",
+      "resultado": [],
+      "url_externa": "https://www.kkdavenuehtx.com"
+    }
+  },
+  "metodo": {
+    "seo": {
+      "title": "Method | Inmotion",
+      "description": "How we launch Inmotion Voice in days and run every custom project, with no black boxes and no surprises."
+    },
+    "hero": {
+      "eyebrow": "( Method )",
+      "h1": "Live in days. No black boxes.",
+      "sub": "Inmotion Voice starts answering in just a few days. And when we build something custom, you know what happens at every step."
+    },
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Understand",
+        "duracion": "",
+        "texto": "We listen before we propose. Your brand, your operation, your numbers.",
+        "entregable": "Diagnosis and opportunity map."
+      },
+      {
+        "numero": 2,
+        "titulo": "Design",
+        "duracion": "",
+        "texto": "We turn the diagnosis into a plan with scope, timeline and investment.",
+        "entregable": "Proposal and prototype."
+      },
+      {
+        "numero": 3,
+        "titulo": "Build",
+        "duracion": "",
+        "texto": "Short deliveries you can test from the first weeks.",
+        "entregable": "Working versions."
+      },
+      {
+        "numero": 4,
+        "titulo": "Launch",
+        "duracion": "",
+        "texto": "We put everything in motion and train your team.",
+        "entregable": "Live system."
+      },
+      {
+        "numero": 5,
+        "titulo": "Grow",
+        "duracion": "Ongoing",
+        "texto": "We measure, improve and add features.",
+        "entregable": "Reports and improvements."
+      }
+    ],
+    "entregable_label": "Deliverable",
+    "compromisos": {
+      "h2": "Our commitments.",
+      "items": [
+        {
+          "titulo": "One person in charge.",
+          "texto": "Someone who knows your project from start to finish."
+        },
+        {
+          "titulo": "Fixed price before we start.",
+          "texto": "No surprises halfway through."
+        },
+        {
+          "titulo": "Nothing ships without your approval.",
+          "texto": "You decide at every stage."
+        },
+        {
+          "titulo": "Everything is yours.",
+          "texto": "Code, data, designs and access."
+        }
+      ]
+    },
+    "activacion": {
+      "eyebrow": "( Inmotion Voice setup )",
+      "h2": "From first contact to the first answered call."
+    },
+    "proyectos_h2": "Custom projects."
+  },
+  "estudio": {
+    "seo": {
+      "title": "About | Inmotion",
+      "description": "We're Inmotion. We built Inmotion Voice, the employee every business needs but can't always afford."
+    },
+    "hero": {
+      "eyebrow": "( About )",
+      "h1": "We build the employee every business needs.",
+      "sub": "We're Inmotion. We help Latino and local businesses stop losing customers to unanswered calls."
+    },
+    "historia": {
+      "h2": "Why Inmotion Voice.",
+      "texto": "We started out building websites. Project after project we saw the same thing: the business did everything right, but the phone rang while they were with another customer, and that caller never came back. So we built Inmotion Voice: an employee who always answers, in English and Spanish, so no business loses customers for being busy doing great work."
+    },
+    "valores": {
+      "h2": "What we believe.",
+      "items": [
+        {
+          "titulo": "Every call matters.",
+          "texto": "Behind every one is a customer."
+        },
+        {
+          "titulo": "Nothing generic.",
+          "texto": "Every business sounds different; so does its employee."
+        },
+        {
+          "titulo": "Close and clear.",
+          "texto": "We speak your language, in English and Spanish."
+        },
+        {
+          "titulo": "If it's not measured, it's not done.",
+          "texto": "Calls answered, appointments booked, customers won back."
+        }
+      ]
+    },
+    "equipo": {
+      "h2": "The team.",
+      "items": []
+    },
+    "cifras": {
+      "h2": "By the numbers.",
+      "items": [
+        {
+          "valor": "8",
+          "etiqueta": "industries with trained AI employees"
+        },
+        {
+          "valor": "2",
+          "etiqueta": "languages on every call"
+        },
+        {
+          "valor": "24/7",
+          "etiqueta": "without a single day off"
+        }
+      ]
+    }
+  },
+  "contacto": {
+    "seo": {
+      "title": "Contact | Inmotion Voice",
+      "description": "Book a 15-minute Inmotion Voice demo or tell us about your project. We get back to you shortly."
+    },
+    "hero": {
+      "eyebrow": "( Contact )",
+      "h1": "Meet your new employee.",
+      "sub": "Book a 15-minute demo and hear how it would answer for your business. We get back to you shortly."
+    },
+    "formulario": {
+      "campos": {
+        "nombre": {
+          "label": "Name"
+        },
+        "email": {
+          "label": "Work email"
+        },
+        "telefono": {
+          "label": "Phone"
+        },
+        "empresa": {
+          "label": "Company"
+        },
+        "industria": {
+          "label": "Industry",
+          "opciones": [
+            "Restaurants",
+            "Barbershops and salons",
+            "Accountants",
+            "Law firms",
+            "HVAC and plumbing",
+            "Dental clinics",
+            "Auto repair",
+            "Real estate",
+            "Other"
+          ]
+        },
+        "necesidad": {
+          "label": "What are you interested in?",
+          "opciones": [
+            "Inmotion Voice",
+            "Website",
+            "Custom development",
+            "Branding",
+            "Digital marketing",
+            "Not sure yet"
+          ],
+          "claves": [
+            "voice",
+            "web",
+            "desarrollo",
+            "branding",
+            "marketing",
+            "otro"
+          ]
+        },
+        "presupuesto": {
+          "label": "Approximate budget",
+          "opciones": [
+            "Under USD 1,000",
+            "USD 1,000 – 5,000",
+            "USD 5,000 – 15,000",
+            "Over USD 15,000"
+          ]
+        },
+        "mensaje": {
+          "label": "Tell us more"
+        }
+      },
+      "boton": "Send",
+      "legal": "By sending, you accept our Privacy Policy and agree to receive messages from Inmotion by email, SMS or WhatsApp.",
+      "exito": "Got it. We're already reading your message; we'll write back very soon.",
+      "error": "Something went wrong. Try again or email us at inmotionteam01@gmail.com."
+    },
+    "otras_vias": [
+      {
+        "texto": "inmotionteam01@gmail.com",
+        "destino": "mailto:inmotionteam01@gmail.com"
+      },
+      {
+        "texto": "(281) 200-8999",
+        "nota": "Houston, Texas",
+        "destino": "tel:+12812008999"
+      }
+    ]
+  },
+  "voice": {
+    "capacidades": {
+      "eyebrow": "( What it does )",
+      "h2": "Everything your best receptionist would do. Without breaks.",
+      "items": [
+        {
+          "numero": "01",
+          "titulo": "Answers 24/7.",
+          "texto": "In seconds, day or night, and many calls at once."
+        },
+        {
+          "numero": "02",
+          "titulo": "Books appointments.",
+          "texto": "Straight into your calendar, no double bookings."
+        },
+        {
+          "numero": "03",
+          "titulo": "Takes orders.",
+          "texto": "With changes, preferences and a confirmation to the customer."
+        },
+        {
+          "numero": "04",
+          "titulo": "Qualifies leads.",
+          "texto": "Asks what you would ask and only sends you the ones worth your time."
+        },
+        {
+          "numero": "05",
+          "titulo": "Transfers urgent calls.",
+          "texto": "Knows when a call needs a human and puts it through."
+        },
+        {
+          "numero": "06",
+          "titulo": "Confirms and reminds.",
+          "texto": "Sends confirmations and reminders by SMS or WhatsApp."
+        },
+        {
+          "numero": "07",
+          "titulo": "Keeps you posted.",
+          "texto": "A summary of every call in your WhatsApp, email or CRM."
+        },
+        {
+          "numero": "08",
+          "titulo": "Speaks your customers' language.",
+          "texto": "English and Spanish, switching mid-call when the caller does."
+        }
+      ]
+    },
+    "comparativa": {
+      "eyebrow": "( Do the math )",
+      "h2": "Does a receptionist's job. For a fraction of the cost.",
+      "columnas": [
+        "",
+        "Receptionist",
+        "Inmotion Voice"
+      ],
+      "filas": [
+        [
+          "Monthly cost",
+          "~USD 3,000 + benefits",
+          "From USD 450"
+        ],
+        [
+          "Hours available per week",
+          "40",
+          "168"
+        ],
+        [
+          "Calls at once",
+          "1",
+          "Unlimited"
+        ],
+        [
+          "CRM and follow-up",
+          "Handwritten notes",
+          "Our CRM or yours, always up to date"
+        ],
+        [
+          "Languages",
+          "Usually one",
+          "English and Spanish"
+        ],
+        [
+          "Vacations and sick days",
+          "Yes",
+          "Never"
+        ],
+        [
+          "Training",
+          "Weeks",
+          "Days"
+        ]
+      ],
+      "nota": "Receptionist cost: U.S. median wage per BLS (2023)."
+    },
+    "roi": {
+      "eyebrow": "( Return on investment )",
+      "h2": "How much are missed calls costing you?",
+      "sub": "Move the sliders to match your business.",
+      "campos": {
+        "llamadas": "Missed calls per week",
+        "valor": "Average customer value (USD)",
+        "cierre": "Out of 100 callers, how many buy?"
+      },
+      "resultado": "What you're leaving on the table every month",
+      "anual": "Per year:",
+      "costo": "Inmotion Voice starts at USD 450 a month.",
+      "nota": "Estimate: missed calls × 4.3 weeks × % who buy × customer value.",
+      "cta": "Win those calls back",
+      "destino": "/contacto?necesidad=voice"
+    },
+    "pasos": {
+      "eyebrow": "( How it works )",
+      "h2": "Live in days, not months.",
+      "pasos": [
+        {
+          "numero": 1,
+          "titulo": "We learn your business.",
+          "texto": "Services, hours, prices and the questions you get most."
+        },
+        {
+          "numero": 2,
+          "titulo": "We train your employee.",
+          "texto": "With your information, your tone and your rules."
+        },
+        {
+          "numero": 3,
+          "titulo": "We connect it.",
+          "texto": "To your number, your calendar and your tools."
+        },
+        {
+          "numero": 4,
+          "titulo": "It starts answering.",
+          "texto": "And gets better with every call."
+        }
+      ],
+      "vis": {
+        "horario": "Mon–Sat · 8 a.m.–6 p.m.",
+        "servicio": "Teeth cleaning · USD 90",
+        "pregunta": "Do you take insurance?",
+        "tono": "Tone",
+        "tono_valor": "Warm and friendly",
+        "idiomas": "English + Español",
+        "reglas": "Emergencies → your cell",
+        "numero": "Your number",
+        "calendario": "Calendar",
+        "crm": "CRM",
+        "entrante": "Incoming call",
+        "en_vivo": "Live",
+        "resultado": "Appointment booked · Thu 10:30",
+        "paso": "Step",
+        "dias": "Live in days"
+      }
+    },
+    "integraciones": {
+      "eyebrow": "( Integrations )",
+      "h2": "Works with the tools you already use.",
+      "items": [
+        "Google Calendar",
+        "Calendly",
+        "WhatsApp",
+        "SMS",
+        "HubSpot",
+        "Your CRM",
+        "Your current number",
+        "Zapier"
+      ],
+      "nota": ""
+    },
+    "planes": {
+      "eyebrow": "( Plans )",
+      "h2": "A full-time employee. For the price of a few hours.",
+      "sub": "A flat monthly price with minutes included. No long contracts. Cancel anytime.",
+      "items": [
+        {
+          "nombre": "Starter",
+          "etiqueta": "To get started",
+          "precio": "USD 450",
+          "periodo": "/mo",
+          "setup": "500 minutes included",
+          "destacado": false,
+          "incluye": [
+            "1 phone number",
+            "Answers 24/7 in English and Spanish",
+            "Books into your calendar",
+            "Summary of every call",
+            "500 minutes a month"
+          ],
+          "cta": "Start with Starter",
+          "destino": "/contacto?plan=starter"
+        },
+        {
+          "nombre": "Pro",
+          "etiqueta": "Most popular",
+          "precio": "USD 630",
+          "periodo": "/mo",
+          "setup": "1,000 minutes included",
+          "destacado": true,
+          "incluye": [
+            "Everything in Starter",
+            "Takes orders and qualifies leads",
+            "SMS and WhatsApp confirmations",
+            "Urgent call transfers",
+            "Inmotion CRM included or integration with your CRM",
+            "1,000 minutes a month"
+          ],
+          "cta": "Get Pro",
+          "destino": "/contacto?plan=pro"
+        },
+        {
+          "nombre": "Business",
+          "etiqueta": "Multiple locations or teams",
+          "precio": "Custom",
+          "periodo": "",
+          "setup": "Quoted by volume",
+          "destacado": false,
+          "incluye": [
+            "Everything in Pro",
+            "Multiple lines and locations",
+            "Custom integrations",
+            "Monthly reports",
+            "Priority support"
+          ],
+          "cta": "Talk to sales",
+          "destino": "/contacto?plan=business"
+        }
+      ]
+    },
+    "escenas": {
+      "contesta": {
+        "hora": "2:14 a.m.",
+        "llamadas": [
+          "Incoming call · answered in 1 s",
+          "Incoming call · answered in 1 s",
+          "Incoming call · answered in 2 s"
+        ],
+        "estado": "3 calls at once · 0 on hold"
+      },
+      "agenda": {
+        "mes": "This week",
+        "dias": [
+          "M",
+          "T",
+          "W",
+          "T",
+          "F"
+        ],
+        "cita": "Thu 10:30 · Cleaning",
+        "nota": "Added to your calendar · No double bookings"
+      },
+      "pedido": {
+        "titulo": "Order #2481",
+        "lineas": [
+          [
+            "2× Al pastor tacos",
+            "$15.00"
+          ],
+          [
+            "1× Large horchata",
+            "$4.50"
+          ],
+          [
+            "Note: no onions",
+            ""
+          ]
+        ],
+        "total": [
+          "Total",
+          "$19.50"
+        ],
+        "estado": "Confirmed by text"
+      },
+      "prospecto": {
+        "titulo": "New lead",
+        "nombre": "Laura M. · Kitchen remodel",
+        "campos": [
+          "Budget: USD 8,000–12,000",
+          "Area: Katy, TX",
+          "Wants to start: this month"
+        ],
+        "estado": "Qualified · Sent to you"
+      },
+      "transfiere": {
+        "cliente": "Caller",
+        "agente": "Inmotion Voice",
+        "alerta": "Emergency detected: water leak",
+        "destino": "Transferring to Carlos (on call)…"
+      },
+      "recuerda": {
+        "para": "Ana",
+        "msj": "Hi Ana, a reminder of your appointment tomorrow at 10:30 a.m. Reply 1 to confirm or 2 to reschedule.",
+        "resp": "1",
+        "ok": "Done! Your appointment is confirmed."
+      },
+      "resumen": {
+        "app": "WhatsApp",
+        "titulo": "Call summary · 3:42 p.m.",
+        "filas": [
+          [
+            "Caller",
+            "Jorge R."
+          ],
+          [
+            "Reason",
+            "AC installation quote"
+          ],
+          [
+            "Outcome",
+            "Visit booked · Fri 9:00 a.m."
+          ],
+          [
+            "Next step",
+            "Bring a printed estimate"
+          ]
+        ]
+      },
+      "idiomas": {
+        "es": "Hola, ¿tienen citas para mañana?",
+        "en": "Hi! Do you have anything tomorrow?",
+        "resp_es": "¡Claro! Tengo 9:00 y 11:30.",
+        "resp_en": "Sure! I have 9:00 and 11:30.",
+        "cambio": "Switches language on its own"
+      }
+    },
+    "crm": {
+      "eyebrow": "( CRM included )",
+      "h2": "Every call ends up in a CRM. Ours or yours.",
+      "sub": "Inmotion Voice doesn't just answer: it logs every customer with their history, the recording, the summary and the next step. No copy-pasting, ever.",
+      "propio": {
+        "chip": "Included",
+        "titulo": "Inmotion CRM",
+        "texto": "Our own CRM, ready on day one. If you don't have one, now you do.",
+        "items": [
+          "Contacts created automatically from every call",
+          "Recording, transcript and summary on each record",
+          "Appointments, orders and leads in one place",
+          "Follow-ups by SMS and WhatsApp"
+        ]
+      },
+      "tuyo": {
+        "chip": "Integration",
+        "titulo": "Your CRM",
+        "texto": "Already using one? We integrate it so everything lands there, without changing how you work.",
+        "items": [
+          "HubSpot",
+          "Salesforce",
+          "GoHighLevel",
+          "Zoho",
+          "Pipedrive",
+          "Whatever you use"
+        ]
+      },
+      "ficha": {
+        "nombre": "María González",
+        "etiqueta": "New patient",
+        "fuente": "Incoming call · 2:14",
+        "eventos": [
+          "Summary: wants whitening, prefers mornings",
+          "Appointment booked · Thu 10:30",
+          "Confirmation sent via WhatsApp"
+        ],
+        "estado": "Synced"
+      }
+    }
+  },
+  "inmotion-voice": {
+    "seo": {
+      "title": "Inmotion Voice: 24/7 AI Receptionist from USD 450/mo",
+      "description": "A virtual employee that answers every call, books, takes orders and keeps you posted. Hear real calls in 8 industries and see how much you'd recover."
+    },
+    "hero": {
+      "eyebrow": "( Inmotion Voice )",
+      "h1": "Meet your new best employee.",
+      "sub": "It works 168 hours a week, handles many calls at once and never asks for time off. You just get the summary.",
+      "cta_primario": {
+        "texto": "Hear it in action ▶",
+        "destino": "#demos"
+      },
+      "cta_secundario": {
+        "texto": "See plans",
+        "destino": "#planes"
+      },
+      "nota": "Live in just a few days · No long contracts · From USD 450/mo"
+    },
+    "dia": {
+      "eyebrow": "( A day on the job )",
+      "h2": "While you work, rest or sleep.",
+      "items": [
+        {
+          "hora": "7:58 a. m.",
+          "titulo": "Before you open.",
+          "texto": "A customer wants the first slot of the day. It's booked and confirmed by text."
+        },
+        {
+          "hora": "12:30 p. m.",
+          "titulo": "Rush hour.",
+          "texto": "Three calls come in at once. All three are answered in seconds."
+        },
+        {
+          "hora": "6:45 p. m.",
+          "titulo": "En español.",
+          "texto": "A customer calls in Spanish, asks about prices and books. You get the summary in English."
+        },
+        {
+          "hora": "9:14 p. m.",
+          "titulo": "You've closed.",
+          "texto": "A new lead leaves their details and what they need. You call back tomorrow with everything ready."
+        },
+        {
+          "hora": "2:03 a. m.",
+          "titulo": "An emergency.",
+          "texto": "It recognizes the emergency and transfers the call to your on-call phone."
+        }
+      ]
+    },
+    "demos": {
+      "h2": "Built for your industry.",
+      "sub": "Pick yours and hear a real call, in English or Spanish."
+    },
+    "seguridad": {
+      "eyebrow": "( Control )",
+      "h2": "You set the rules.",
+      "items": [
+        {
+          "titulo": "Every call, recorded.",
+          "texto": "Listen, read the transcript or check the summary anytime."
+        },
+        {
+          "titulo": "Transfer rules.",
+          "texto": "You decide which calls get transferred, to whom and when."
+        },
+        {
+          "titulo": "Sounds like your brand.",
+          "texto": "Your name, your tone, your answers. We adjust it anytime."
+        },
+        {
+          "titulo": "Your data is yours.",
+          "texto": "Encrypted and never used for anything else."
+        }
+      ]
+    },
+    "cierre": {
+      "h2": "Your phone, in motion 24/7.",
+      "cta": {
+        "texto": "Get my AI employee",
+        "destino": "/contacto?necesidad=voice"
+      }
+    }
+  },
+  "sol-web": {
+    "seo": {
+      "title": "Websites that sell | Inmotion",
+      "description": "Websites, SEO systems and e-commerce designed to turn traffic into revenue. Strategic UI/UX, speed, basic SEO and WhatsApp. From USD 700."
+    },
+    "hero": {
+      "eyebrow": "( 01 · Websites )",
+      "h1": "Your business deserves a website that sells.",
+      "sub": "We build websites, SEO systems, and e-commerce experiences designed to turn traffic into revenue."
+    },
+    "intro": {
+      "h2": "Websites that turn visitors into clients.",
+      "sub": "Your site should help you sell. Not just look good.",
+      "cta_primario": {
+        "texto": "Start my project — USD 700",
+        "destino": "/contacto?necesidad=web&plan=website-700"
+      },
+      "cta_secundario": {
+        "texto": "I have questions",
+        "destino": "/contacto?necesidad=web"
+      }
+    },
+    "incluye": {
+      "eyebrow": "( What's included )",
+      "h2": "Everything your site needs to sell.",
+      "items": [
+        "Strategic UI/UX design",
+        "Responsive site",
+        "Speed optimization",
+        "Basic SEO",
+        "Conversion forms",
+        "WhatsApp integration",
+        "Strategic CTAs",
+        "Trust-focused design"
+      ]
+    },
+    "problemas": {
+      "eyebrow": "( Problems we solve )",
+      "h2": "Sound familiar?",
+      "items": [
+        {
+          "problema": "My site doesn't generate clients",
+          "solucion": "We build structures focused on conversion."
+        },
+        {
+          "problema": "My business doesn't inspire trust",
+          "solucion": "Premium, professional design."
+        },
+        {
+          "problema": "My site loads slowly",
+          "solucion": "Technical optimization and performance tuning."
+        },
+        {
+          "problema": "People come and leave",
+          "solucion": "Experience focused on retention and action."
+        }
+      ]
+    },
+    "bloque_principal": {
+      "tipo": "precios",
+      "h2": "Pricing.",
+      "items": [
+        {
+          "titulo": "Website",
+          "texto": "Strategic, fast and easy to manage.",
+          "precio": "From USD 700"
+        },
+        {
+          "titulo": "E-commerce",
+          "texto": "Stores ready to sell from day one.",
+          "precio": "From USD 1,400"
+        },
+        {
+          "titulo": "Website + Inmotion Voice",
+          "texto": "Your new site plus your AI employee answering every call it brings in.",
+          "precio": "USD 700 + USD 450/mo"
+        }
+      ]
+    },
+    "voice": {
+      "eyebrow": "( Powered by Inmotion Voice )",
+      "h2": "Your website brings them in. Inmotion Voice answers when they call.",
+      "texto": "The call button is the most important button on your site. Connect it to an employee who always answers, books and keeps you posted.",
+      "cta": "Meet Inmotion Voice",
+      "destino": "/inmotion-voice"
+    },
+    "cierre": {
+      "h2": "Your site can be your best salesperson.",
+      "texto": "A strategic asset that works 24/7 to attract and convert clients.",
+      "cta": "I want my website — USD 700",
+      "destino": "/contacto?necesidad=web&plan=website-700"
+    }
+  },
+  "sol-desarrollo": {
+    "seo": {
+      "title": "Custom software development: CRM, apps and automation | Inmotion",
+      "description": "CRMs, apps, platforms and automations built around how your business runs. Your code, your data."
+    },
+    "hero": {
+      "eyebrow": "( 02 · Custom development )",
+      "h1": "Off-the-shelf software fits everyone. Yours fits only you.",
+      "sub": "We design and build CRMs, apps and automations around how your business runs, connected to Inmotion Voice."
+    },
+    "bloque_principal": {
+      "tipo": "grid",
+      "h2": "What we build.",
+      "items": [
+        {
+          "titulo": "Your own CRM",
+          "texto": "Customers, sales and follow-up your way, with every call logged automatically."
+        },
+        {
+          "titulo": "Apps and platforms",
+          "texto": "Bookings, orders, payments and loyalty, under your brand."
+        },
+        {
+          "titulo": "Automations",
+          "texto": "Your website, CRM, WhatsApp, store and accounting connected so information flows on its own."
+        },
+        {
+          "titulo": "Dashboards and reports",
+          "texto": "Your numbers on one screen, in real time."
+        }
+      ]
+    },
+    "bloque_secundario": {
+      "tipo": "columnas",
+      "h2": "Truly yours.",
+      "items": [
+        {
+          "titulo": "Your code.",
+          "texto": "No licenses to pay forever."
+        },
+        {
+          "titulo": "Your data.",
+          "texto": "Stored where you decide."
+        },
+        {
+          "titulo": "Fixed price.",
+          "texto": "Clear scope, timeline and budget before we start."
+        }
+      ]
+    },
+    "voice": {
+      "eyebrow": "( Powered by Inmotion Voice )",
+      "h2": "Every call Inmotion Voice answers lands in your system automatically.",
+      "texto": "Lead, booking, order or emergency: it's logged in your CRM with the summary and recording. No copy-paste needed.",
+      "cta": "Meet Inmotion Voice",
+      "destino": "/inmotion-voice"
+    },
+    "cierre": {
+      "h2": "Stop adapting to your software.",
+      "cta": "Get a quote",
+      "destino": "/contacto?necesidad=desarrollo"
+    }
+  },
+  "sol-branding": {
+    "seo": {
+      "title": "Branding and brand identity | Inmotion",
+      "description": "Logo, visual identity, brand voice and guidelines for businesses that want to be remembered, and sound the same on every call."
+    },
+    "hero": {
+      "eyebrow": "( 03 · Branding )",
+      "h1": "Before they buy from you, they have to remember you.",
+      "sub": "We build clear, consistent brands: how you look, how you speak and how you sound when a customer calls."
+    },
+    "bloque_principal": {
+      "tipo": "entregables",
+      "h2": "What you get.",
+      "items": [
+        {
+          "titulo": "Logo and visual identity",
+          "texto": "Logo, colors, typography and applications."
+        },
+        {
+          "titulo": "Brand voice",
+          "texto": "How your brand speaks on the web, on social and on the phone."
+        },
+        {
+          "titulo": "Brand guidelines",
+          "texto": "Simple rules so everything looks and sounds consistent."
+        },
+        {
+          "titulo": "Launch assets",
+          "texto": "Business cards, social, signage and ready-to-use templates."
+        }
+      ]
+    },
+    "voice": {
+      "eyebrow": "( Powered by Inmotion Voice )",
+      "h2": "We give your brand a voice. Literally.",
+      "texto": "Inmotion Voice greets callers with your name, uses your tone and answers like your best employee would. Your brand, on the phone too.",
+      "cta": "Meet Inmotion Voice",
+      "destino": "/inmotion-voice"
+    },
+    "cierre": {
+      "h2": "Make your brand look, read and sound the same.",
+      "cta": "Start your brand",
+      "destino": "/contacto?necesidad=branding"
+    }
+  },
+  "sol-marketing": {
+    "seo": {
+      "title": "Digital marketing: SEO, Google Ads and social | Inmotion",
+      "description": "Local SEO, Google and Meta ads and a digital audit to make your phone ring, and get every call answered."
+    },
+    "hero": {
+      "eyebrow": "( 04 · Digital marketing )",
+      "h1": "Getting customers is half the job. Answering them is the other half.",
+      "sub": "SEO, ads and social that drive calls, connected to an employee who never lets one go unanswered."
+    },
+    "bloque_principal": {
+      "tipo": "precios",
+      "h2": "What's included.",
+      "items": [
+        {
+          "titulo": "Local SEO",
+          "texto": "Show up when people search nearby.",
+          "precio": "From USD 500"
+        },
+        {
+          "titulo": "Google and Meta Ads",
+          "texto": "Campaigns measured in calls and customers, not clicks.",
+          "precio": "Custom quote"
+        },
+        {
+          "titulo": "Social media",
+          "texto": "Consistent content in your brand's voice.",
+          "precio": "Custom quote"
+        },
+        {
+          "titulo": "Digital audit",
+          "texto": "What's holding back your online sales and how to fix it.",
+          "precio": "USD 800"
+        }
+      ]
+    },
+    "voice": {
+      "eyebrow": "( Powered by Inmotion Voice )",
+      "h2": "You pay for every call your ads generate. Don't lose a single one.",
+      "texto": "An ad that rings your phone at 9 p.m. only works if someone answers. Inmotion Voice answers, qualifies and books.",
+      "cta": "Meet Inmotion Voice",
+      "destino": "/inmotion-voice"
+    },
+    "cierre": {
+      "h2": "More calls. Every one answered.",
+      "cta": "Grow your business",
+      "destino": "/contacto?necesidad=marketing"
+    }
+  }
+}

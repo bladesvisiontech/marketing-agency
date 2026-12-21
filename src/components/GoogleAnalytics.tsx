@@ -11,6 +11,8 @@ export default function GoogleAnalytics() {
         {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 window.gtag = gtag;
+try { if (localStorage.getItem('im-cookies') === 'essential') window['ga-disable-${GA_MEASUREMENT_ID}'] = true; } catch (e) {}
+window.addEventListener('analytics-off', function () { window['ga-disable-${GA_MEASUREMENT_ID}'] = true; });
 gtag('js', new Date());
 gtag('config', '${GA_MEASUREMENT_ID}');`}
       </Script>
