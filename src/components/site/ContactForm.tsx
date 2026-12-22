@@ -58,7 +58,8 @@ export default function ContactForm({ locale, form, industrySlugs }: { locale: L
   );
 
   return (
-    <form onSubmit={submit} className="grid gap-4 sm:grid-cols-2" noValidate={false}>
+    <form onSubmit={submit} className="relative grid gap-4 sm:grid-cols-2" noValidate={false}>
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] h-px w-px opacity-0" />
       <div>
         {label("nombre", c.nombre.label, true)}
         <input id="f-nombre" name="nombre" required autoComplete="name" className={field} />

@@ -1,6 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
-
-const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+import { guard } from "@/lib/guard";
 
 const SYSTEM_PROMPT = `You are the sales assistant on the website of Inmotion (the visitor clicked "Talk to sales"). Inmotion's flagship product is Inmotion Voice — "Meet your new best employee": an AI receptionist that never takes a break.
 
@@ -40,7 +39,11 @@ Rules:
 
 export async function POST(request: Request) {
   try {
-    const { messages } = await request.json();
+    if (!process.env.ANTHROPIC_API_KEY) return Response.json({ error: "Chat unavailable" }, { status: 503 });
+    const g = await guard(request, { name: "chat", max: 30, maxBytes: 40_000 });
+    if ("error" in g) return g.error;
+    const { messages } = g.body;
+    const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
     if (!Array.isArray(messages) || messages.length === 0) {
       return Response.json({ error: "Invalid messages" }, { status: 400 });
@@ -49,8 +52,9 @@ export async function POST(request: Request) {
     // Sanitize messages to only allowed roles
     const sanitized = messages
       .filter((m: { role: string; content: string }) =>
-        ["user", "assistant"].includes(m.role) && typeof m.content === "string"
+        ["user", "assistant"].includes(m.role) && typeof m.content === "string" && m.content.trim() !== ""
       )
+      .map((m: { role: "user" | "assistant"; content: string }) => ({ role: m.role, content: m.content.slice(0, 2000) }))
       .slice(-20); // keep last 20 messages max
     // La API exige que la conversación empiece con el usuario (el saludo inicial es del asistente)
     while (sanitized.length && sanitized[0].role !== "user") sanitized.shift();

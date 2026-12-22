@@ -22,13 +22,15 @@ export default function Newsletter({
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const email = new FormData(e.currentTarget).get("email");
+    const fd = new FormData(e.currentTarget);
+    const email = fd.get("email");
+    const website = fd.get("website");
     setState("sending");
     try {
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, locale }),
+        body: JSON.stringify({ email, locale, website }),
       });
       setState(res.ok ? "ok" : "error");
     } catch {
@@ -37,7 +39,8 @@ export default function Newsletter({
   }
 
   return (
-    <form onSubmit={submit} className="max-w-[420px]">
+    <form onSubmit={submit} className="relative max-w-[420px]">
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px] h-px w-px opacity-0" />
       <p className="t-small text-fg">{texto}</p>
       <div className="mt-4 flex h-[48px] items-center rounded-full bg-surface pl-5 pr-1 focus-within:ring-1 focus-within:ring-line-strong">
         <label htmlFor="nl-email" className="sr-only">{placeholder}</label>

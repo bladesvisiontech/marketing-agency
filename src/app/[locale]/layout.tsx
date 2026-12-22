@@ -4,13 +4,11 @@ import { Outfit } from "next/font/google";
 import "@/app/globals.css";
 import { getMessages, isValidLocale, locales } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
-import { qrSvg } from "@/lib/qr";
 import SmoothScroll from "@/components/site/SmoothScroll";
 import Beam from "@/components/site/Beam";
 import Loader from "@/components/site/Loader";
 import Cursor from "@/components/site/Cursor";
 import PillNav from "@/components/site/PillNav";
-import WhatsAppPanel from "@/components/site/WhatsAppPanel";
 import CookieBanner from "@/components/site/CookieBanner";
 import FloatingAI from "@/components/site/FloatingAI";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
@@ -41,8 +39,6 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!isValidLocale(locale)) notFound();
   const m = getMessages(locale as Locale);
-  const whatsapp = m.home.cta_final.cta_secundario.destino;
-  const qr = await qrSvg(whatsapp);
 
   return (
     <html lang={locale} className={outfit.variable} suppressHydrationWarning>
@@ -62,14 +58,6 @@ export default async function LocaleLayout({
         <SmoothScroll />
         <PillNav locale={locale as Locale} header={m.header} megamenu={m.megamenu} ui={m.ui} />
         <main id="main">{children}</main>
-        <WhatsAppPanel
-          qr={qr}
-          url={whatsapp}
-          title={m.ui.whatsapp_titulo}
-          text={m.ui.whatsapp_qr}
-          open={m.ui.whatsapp_abrir}
-          close={m.ui.cerrar}
-        />
         <FloatingAI label={m.microcopy.boton_flotante} ui={m.ui} locale={locale as Locale} />
         <CookieBanner texts={m.microcopy.cookies} />
         <Cursor />
