@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 
 const KEY = "im-cookies";
 
-export default function CookieBanner({ texts }: { texts: { texto: string; aceptar: string; configurar: string } }) {
+export default function CookieBanner({ texts, moreHref }: { texts: { texto: string; aceptar: string; configurar: string; mas: { texto: string } }; moreHref: string }) {
   const [show, setShow] = useState(false);
   const [config, setConfig] = useState(false);
   const [analytics, setAnalytics] = useState(true);
@@ -36,7 +36,10 @@ export default function CookieBanner({ texts }: { texts: { texto: string; acepta
       aria-label="Cookies"
       className={`fixed bottom-[84px] left-[var(--gutter)] z-[55] w-[calc(100vw-2*var(--gutter))] max-w-[340px] rounded-[var(--r-md)] bg-surface p-4 shadow-[0_20px_60px_rgba(0,0,0,0.45)] transition-[transform,opacity,visibility] duration-700 ease-[var(--ease)] md:bottom-[40px] ${show ? "visible translate-y-0 opacity-100" : "invisible translate-y-6 opacity-0"}`}
     >
-      <p className="t-small text-fg">{texts.texto}</p>
+      <p className="t-small text-fg">
+        {texts.texto}{" "}
+        <a href={moreHref} className="text-muted underline underline-offset-4 hover:text-fg">{texts.mas.texto}</a>
+      </p>
       {config && (
         <label className="t-small mt-3 flex items-center justify-between gap-3 text-muted">
           Analytics

@@ -10,6 +10,7 @@ import Loader from "@/components/site/Loader";
 import Cursor from "@/components/site/Cursor";
 import PillNav from "@/components/site/PillNav";
 import CookieBanner from "@/components/site/CookieBanner";
+import { href } from "@/lib/routes";
 import FloatingAI from "@/components/site/FloatingAI";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import JsonLd from "@/components/JsonLd";
@@ -59,7 +60,7 @@ export default async function LocaleLayout({
         <PillNav locale={locale as Locale} header={m.header} megamenu={m.megamenu} ui={m.ui} />
         <main id="main">{children}</main>
         <FloatingAI label={m.microcopy.boton_flotante} ui={m.ui} locale={locale as Locale} />
-        <CookieBanner texts={m.microcopy.cookies} />
+        <CookieBanner texts={m.microcopy.cookies} moreHref={href(locale as Locale, m.microcopy.cookies.mas.destino)} />
         <Cursor />
         <GoogleAnalytics />
       </body>

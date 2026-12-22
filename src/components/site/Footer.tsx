@@ -105,6 +105,13 @@ export default function Footer({
         <div className="rule mt-10" />
         <div className="t-micro flex flex-wrap items-center justify-between gap-4 py-5 text-muted">
           <span>{f.legal.copyright}</span>
+          <ul className="flex flex-wrap gap-x-5 gap-y-1">
+            {f.legal.links.map((l) => (
+              <li key={l.destino}>
+                <Link href={href(locale, l.destino)} className="link-u hover:text-fg">{l.texto}</Link>
+              </li>
+            ))}
+          </ul>
           <span className="md:hidden">
             <BackToTop label={m.ui.subir} />
           </span>

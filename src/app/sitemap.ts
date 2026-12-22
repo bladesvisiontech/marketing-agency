@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { locales } from "@/lib/i18n";
-import { INDUSTRY_SLUGS, PROJECT_SLUGS, SOLUTION_SLUGS } from "@/lib/routes";
+import { INDUSTRY_SLUGS, LEGAL_SLUGS, PROJECT_SLUGS, SOLUTION_SLUGS } from "@/lib/routes";
 import { abs } from "@/lib/seo";
 
 /** Rutas internas (en español, sin idioma) con su prioridad */
@@ -15,6 +15,7 @@ const PAGES: [string, number, MetadataRoute.Sitemap[number]["changeFrequency"]][
   ["/metodo", 0.4, "yearly"],
   ["/estudio", 0.4, "yearly"],
   ["/contacto", 0.6, "yearly"],
+  ...LEGAL_SLUGS.map((s) => [`/legal/${s}`, 0.2, "yearly"] as [string, number, "yearly"]),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

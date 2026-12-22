@@ -14,6 +14,7 @@ const SECTIONS: Record<string, string> = {
   metodo: "method",
   estudio: "studio",
   contacto: "contact",
+  legal: "legal",
 };
 
 /** Slugs de segundo nivel por sección: español → inglés */
@@ -34,6 +35,12 @@ const SLUGS: Record<string, Record<string, string>> = {
     talleres: "auto-repair",
     "bienes-raices": "real-estate",
   },
+  legal: {
+    privacidad: "privacy",
+    terminos: "terms",
+    "grabacion-de-llamadas": "call-recording",
+    cookies: "cookies",
+  },
 };
 
 const invert = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([k, v]) => [v, k]));
@@ -42,6 +49,7 @@ const SLUGS_EN = Object.fromEntries(Object.entries(SLUGS).map(([s, m]) => [s, in
 
 export const SOLUTION_SLUGS = Object.keys(SLUGS.soluciones);
 export const INDUSTRY_SLUGS = Object.keys(SLUGS.industrias);
+export const LEGAL_SLUGS = Object.keys(SLUGS.legal);
 export const PROJECT_SLUGS = ["blades-vision", "kkd-avenue"];
 
 /**

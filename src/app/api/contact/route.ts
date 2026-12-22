@@ -33,6 +33,7 @@ export async function POST(request: Request) {
       ["Plan de interés", f("plan")],
       ["Presupuesto", f("presupuesto")],
       ["Mensaje", mensaje],
+      ["Consentimiento SMS/WhatsApp", b.sms === "si" ? `Sí — ${new Date().toISOString()}` : "No"],
       ["Idioma", f("locale", 5)],
     ]));
     const { error } = await resend.emails.send({ from: FROM_EMAIL, to: TO_EMAIL, replyTo: email, subject, html });

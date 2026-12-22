@@ -7,6 +7,7 @@
 import { useState, useSyncExternalStore } from "react";
 import { trackEvent } from "@/lib/analytics";
 import type { Locale, Messages } from "@/lib/i18n";
+import { href } from "@/lib/routes";
 
 type Form = Messages["contacto"]["formulario"];
 
@@ -106,8 +107,21 @@ export default function ContactForm({ locale, form, industrySlugs }: { locale: L
         {label("mensaje", c.mensaje.label, true)}
         <textarea id="f-mensaje" name="mensaje" required rows={5} className={`${field} h-auto resize-none py-3`} />
       </div>
+      <label className="t-micro flex items-start gap-3 text-muted sm:col-span-2">
+        <input type="checkbox" name="sms" value="si" className="mt-[2px] h-4 w-4 shrink-0 accent-[var(--accent)]" />
+        <span>{form.sms}</span>
+      </label>
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="t-micro max-w-[44ch] text-muted">{form.legal}</p>
+        <p className="t-micro max-w-[44ch] text-muted">
+          {form.legal.split("{privacidad}").map((part, i) =>
+            i === 0 ? part : (
+              <span key={i}>
+                <a href={href(locale, form.legal_link.destino)} className="underline underline-offset-4 hover:text-fg">{form.legal_link.texto}</a>
+                {part}
+              </span>
+            ),
+          )}
+        </p>
         <button type="submit" disabled={state === "sending"} className="btn btn-primary shrink-0 disabled:opacity-60">
           <span className="btn-label"><span>{form.boton}</span><span aria-hidden="true">{form.boton}</span></span>
         </button>

@@ -199,10 +199,22 @@
     "legal": {
       "copyright": "© 2026 Inmotion",
       "links": [
-        "Privacy",
-        "Terms",
-        "Call recording notice",
-        "Cookies"
+        {
+          "texto": "Privacy",
+          "destino": "/legal/privacidad"
+        },
+        {
+          "texto": "Terms",
+          "destino": "/legal/terminos"
+        },
+        {
+          "texto": "Call recording notice",
+          "destino": "/legal/grabacion-de-llamadas"
+        },
+        {
+          "texto": "Cookies",
+          "destino": "/legal/cookies"
+        }
       ]
     }
   },
@@ -228,7 +240,11 @@
     "cookies": {
       "texto": "We use cookies to make everything work better.",
       "aceptar": "Accept",
-      "configurar": "Settings"
+      "configurar": "Settings",
+      "mas": {
+        "texto": "Learn more",
+        "destino": "/legal/cookies"
+      }
     }
   },
   "ui": {
@@ -998,9 +1014,14 @@
         }
       },
       "boton": "Send",
-      "legal": "By sending, you accept our Privacy Policy and agree to receive messages from Inmotion by email, SMS or WhatsApp.",
+      "legal": "By submitting you agree to our {privacidad}.",
       "exito": "Got it. We're already reading your message; we'll write back very soon.",
-      "error": "Something went wrong. Try again or email us at inmotionteam01@gmail.com."
+      "error": "Something went wrong. Try again or email us at inmotionteam01@gmail.com.",
+      "legal_link": {
+        "texto": "Privacy Policy",
+        "destino": "/legal/privacidad"
+      },
+      "sms": "I agree to receive text messages (SMS) and WhatsApp messages from Inmotion about my request, appointments and updates. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. (Optional)"
     },
     "otras_vias": [
       {
@@ -1565,6 +1586,54 @@
       "h1": "Off-the-shelf software fits everyone. Yours fits only you.",
       "sub": "We design and build CRMs, apps and automations around how your business runs, connected to Inmotion Voice."
     },
+    "intro": {
+      "h2": "Software built around how you operate.",
+      "sub": "If your team spends the day copying data between spreadsheets, WhatsApp and scattered apps, it's time for a system of your own.",
+      "cta_primario": {
+        "texto": "Quote my project",
+        "destino": "/contacto?necesidad=desarrollo"
+      },
+      "cta_secundario": {
+        "texto": "I have questions",
+        "destino": "/contacto?necesidad=desarrollo"
+      }
+    },
+    "incluye": {
+      "eyebrow": "( What's included )",
+      "h2": "Everything your system needs to work from day one.",
+      "items": [
+        "Operations assessment",
+        "UX design for every screen",
+        "Custom CRM or platform",
+        "Web and mobile app",
+        "Integration with your tools",
+        "Automation of repetitive tasks",
+        "Connection to Inmotion Voice",
+        "Training and support"
+      ]
+    },
+    "problemas": {
+      "eyebrow": "( Problems we solve )",
+      "h2": "Sound familiar?",
+      "items": [
+        {
+          "problema": "My team wastes hours copying data",
+          "solucion": "We automate the flow so information moves on its own."
+        },
+        {
+          "problema": "I use five apps that don't talk to each other",
+          "solucion": "We connect them or replace them with one system."
+        },
+        {
+          "problema": "I don't know my sales until month-end",
+          "solucion": "Dashboards with your numbers in real time."
+        },
+        {
+          "problema": "The software I pay for doesn't fit my business",
+          "solucion": "We build around the way you work."
+        }
+      ]
+    },
     "bloque_principal": {
       "tipo": "grid",
       "h2": "What we build.",
@@ -1628,6 +1697,54 @@
       "h1": "Before they buy from you, they have to remember you.",
       "sub": "We build clear, consistent brands: how you look, how you speak and how you sound when a customer calls."
     },
+    "intro": {
+      "h2": "A brand people recognize in seconds.",
+      "sub": "Your brand isn't just your logo: it's how people see you, how you speak and how they remember you.",
+      "cta_primario": {
+        "texto": "Start my brand",
+        "destino": "/contacto?necesidad=branding"
+      },
+      "cta_secundario": {
+        "texto": "I have questions",
+        "destino": "/contacto?necesidad=branding"
+      }
+    },
+    "incluye": {
+      "eyebrow": "( What's included )",
+      "h2": "Everything your brand needs to look professional.",
+      "items": [
+        "Strategy and positioning",
+        "Logo and variations",
+        "Color palette and typography",
+        "Voice and key messages",
+        "Brand guidelines",
+        "Social media templates",
+        "Stationery and launch pieces",
+        "Greeting and tone for Inmotion Voice"
+      ]
+    },
+    "problemas": {
+      "eyebrow": "( Problems we solve )",
+      "h2": "Sound familiar?",
+      "items": [
+        {
+          "problema": "My brand looks improvised",
+          "solucion": "A professional identity, consistent everywhere."
+        },
+        {
+          "problema": "Nobody remembers my name",
+          "solucion": "A clear, distinctive brand that's easy to remember."
+        },
+        {
+          "problema": "Every piece looks different",
+          "solucion": "Guidelines and templates so everything matches."
+        },
+        {
+          "problema": "I only compete on price",
+          "solucion": "A brand that justifies charging what you're worth."
+        }
+      ]
+    },
     "bloque_principal": {
       "tipo": "entregables",
       "h2": "What you get.",
@@ -1673,6 +1790,54 @@
       "h1": "Getting customers is half the job. Answering them is the other half.",
       "sub": "SEO, ads and social that drive calls, connected to an employee who never lets one go unanswered."
     },
+    "intro": {
+      "h2": "Marketing that makes your phone ring.",
+      "sub": "We measure success in calls and clients, not likes or clicks.",
+      "cta_primario": {
+        "texto": "I want more clients",
+        "destino": "/contacto?necesidad=marketing"
+      },
+      "cta_secundario": {
+        "texto": "I have questions",
+        "destino": "/contacto?necesidad=marketing"
+      }
+    },
+    "incluye": {
+      "eyebrow": "( What's included )",
+      "h2": "Everything you need to get found and chosen.",
+      "items": [
+        "Digital presence audit",
+        "Optimized Google Business Profile",
+        "Local SEO",
+        "Google Ads campaigns",
+        "Facebook and Instagram campaigns",
+        "Social media content",
+        "Call and form tracking",
+        "Monthly results report"
+      ]
+    },
+    "problemas": {
+      "eyebrow": "( Problems we solve )",
+      "h2": "Sound familiar?",
+      "items": [
+        {
+          "problema": "Nobody finds me on Google",
+          "solucion": "Local SEO and an optimized Google profile."
+        },
+        {
+          "problema": "I spend on ads and see no clients",
+          "solucion": "Campaigns measured by real calls and sales."
+        },
+        {
+          "problema": "I don't have time for social media",
+          "solucion": "Consistent content in your brand's voice."
+        },
+        {
+          "problema": "They call but I can't pick up",
+          "solucion": "Inmotion Voice answers every call your campaigns generate."
+        }
+      ]
+    },
     "bloque_principal": {
       "tipo": "precios",
       "h2": "What's included.",
@@ -1710,6 +1875,251 @@
       "h2": "More calls. Every one answered.",
       "cta": "Grow your business",
       "destino": "/contacto?necesidad=marketing"
+    }
+  },
+  "legal_paginas": {
+    "ui": {
+      "actualizado": "Last updated: December 21, 2026",
+      "eyebrow": "( Legal )",
+      "otras": "Other documents"
+    },
+    "privacidad": {
+      "seo": {
+        "title": "Privacy Policy | Inmotion",
+        "description": "What data Inmotion collects on inmotionteam.com, why, who it is shared with and how to exercise your rights."
+      },
+      "h1": "Privacy Policy.",
+      "intro": "This policy explains what data Inmotion (“Inmotion”, “we”) collects when you visit inmotionteam.com or contact us, how we use it and the choices you have.",
+      "secciones": [
+        {
+          "h2": "Who we are",
+          "texto": [
+            "Inmotion is a company based in Houston, Texas, United States. For any privacy matter, email us at inmotionteam01@gmail.com or call (281) 200-8999."
+          ]
+        },
+        {
+          "h2": "What we collect",
+          "texto": [
+            "Data you give us: name, email, phone, company, industry, service of interest, approximate budget and the message you write in the contact form; your email if you subscribe to the newsletter; and anything you type if you use the site chat.",
+            "Data collected automatically: IP address, browser and device type, pages visited, where you came from and actions such as button clicks or demo plays. We collect it with Google Analytics, Cloudflare Web Analytics and the technical logs of our hosting and security providers."
+          ]
+        },
+        {
+          "h2": "How we use it",
+          "texto": [
+            "To answer your requests, book demos and send quotes; to send you SMS or WhatsApp messages only if you gave consent; to send the newsletter if you subscribed; to understand how the site is used and improve it; to protect the site against spam and abuse (for example, by limiting submissions per IP address); and to meet legal obligations."
+          ]
+        },
+        {
+          "h2": "Text messages and WhatsApp",
+          "texto": [
+            "We only send you SMS or WhatsApp messages if you checked the consent box on the form. Consent is not a condition of purchase. Message frequency varies and message and data rates may apply. Reply STOP to opt out or HELP for help.",
+            "We do not sell or share your phone number or your consent with third parties for their own marketing."
+          ]
+        },
+        {
+          "h2": "Who we share it with",
+          "texto": [
+            "We do not sell your personal data. We only share it with providers that help us run the site: Vercel (hosting), Cloudflare (network and security), Resend (email delivery), Google (analytics) and, if you use the chat, the artificial intelligence provider that processes it. These providers may only use it to provide their service to us.",
+            "We may also share it when required by law or to protect our rights."
+          ]
+        },
+        {
+          "h2": "Cookies",
+          "texto": [
+            "We use cookies and similar technologies to make the site work and to measure its use. You can turn off analytics from the cookie notice. Details are in our Cookie Policy."
+          ]
+        },
+        {
+          "h2": "How long we keep it",
+          "texto": [
+            "We keep your contact data as long as needed to handle your request and our business relationship, and up to 3 years after the last contact, unless you ask us to delete it sooner or the law requires a different period."
+          ]
+        },
+        {
+          "h2": "Your rights",
+          "texto": [
+            "You can ask us to access, correct, delete or receive a copy of your data, and to stop using it for marketing. If you live in Texas, California or another state with privacy laws, you may have additional rights under those laws.",
+            "To exercise them, email inmotionteam01@gmail.com. We will respond within 45 days and will not treat you differently for exercising your rights."
+          ]
+        },
+        {
+          "h2": "Security",
+          "texto": [
+            "We use encrypted connections (HTTPS), restricted access to information and protection against spam and abuse. No system is 100% secure, but we work to protect your data."
+          ]
+        },
+        {
+          "h2": "Children",
+          "texto": [
+            "The site is aimed at businesses. It is not intended for children under 13 and we do not knowingly collect data from children."
+          ]
+        },
+        {
+          "h2": "Changes to this policy",
+          "texto": [
+            "If we change this policy, we will post the new version on this page with its update date."
+          ]
+        }
+      ]
+    },
+    "terminos": {
+      "seo": {
+        "title": "Terms of Use | Inmotion",
+        "description": "Terms of use for inmotionteam.com."
+      },
+      "h1": "Terms of Use.",
+      "intro": "By using inmotionteam.com you agree to these terms. If you do not agree, please do not use the site.",
+      "secciones": [
+        {
+          "h2": "The site",
+          "texto": [
+            "inmotionteam.com presents Inmotion's services: Inmotion Voice, websites, custom development, branding and digital marketing. Site information is general and may change without notice."
+          ]
+        },
+        {
+          "h2": "Prices and proposals",
+          "texto": [
+            "Published prices are for reference and in U.S. dollars (USD). The final scope, price and terms of each service are set in a written proposal or contract. If the site and the contract differ, the contract prevails."
+          ]
+        },
+        {
+          "h2": "Demos and examples",
+          "texto": [
+            "Demo calls are examples created to show how Inmotion Voice works. Names and situations are fictional, and real results depend on each business."
+          ]
+        },
+        {
+          "h2": "Acceptable use",
+          "texto": [
+            "You may not use the site to send spam or false information, attack or overload the site, attempt unauthorized access to systems or data, or copy its content in bulk or by automated means."
+          ]
+        },
+        {
+          "h2": "Intellectual property",
+          "texto": [
+            "The Inmotion brand, logos, designs, text, recordings and other site content belong to Inmotion or its licensors. You may not use them without written permission."
+          ]
+        },
+        {
+          "h2": "Links to other sites",
+          "texto": [
+            "The site may link to third-party sites. We are not responsible for their content or privacy practices."
+          ]
+        },
+        {
+          "h2": "No warranties",
+          "texto": [
+            "The site is provided “as is”. We do our best to keep information accurate and available, but we do not guarantee it is free of errors or interruptions."
+          ]
+        },
+        {
+          "h2": "Limitation of liability",
+          "texto": [
+            "To the extent permitted by law, Inmotion will not be liable for indirect, incidental or consequential damages arising from use of the site."
+          ]
+        },
+        {
+          "h2": "Governing law",
+          "texto": [
+            "These terms are governed by the laws of the State of Texas, United States. Any dispute will be resolved in the courts of Harris County, Texas."
+          ]
+        },
+        {
+          "h2": "Contact",
+          "texto": [
+            "If you have questions about these terms, email inmotionteam01@gmail.com or call (281) 200-8999."
+          ]
+        }
+      ]
+    },
+    "grabacion-de-llamadas": {
+      "seo": {
+        "title": "Call Recording Notice | Inmotion Voice",
+        "description": "How calls answered by Inmotion Voice are recorded, transcribed and used."
+      },
+      "h1": "Call Recording Notice.",
+      "intro": "Inmotion Voice is an artificial intelligence assistant that answers calls on behalf of the businesses that use it. This notice explains how those calls are recorded and used.",
+      "secciones": [
+        {
+          "h2": "Who answers",
+          "texto": [
+            "When you call a business that uses Inmotion Voice, you are answered by an artificial intelligence assistant, not a person. When needed, it can transfer you to someone at the business."
+          ]
+        },
+        {
+          "h2": "Recording and transcription",
+          "texto": [
+            "Calls answered by Inmotion Voice may be recorded and transcribed. They are used to create a summary for the business, log appointments, orders or requests, and improve service quality."
+          ]
+        },
+        {
+          "h2": "Who has access",
+          "texto": [
+            "The business you called is responsible for that information and can see the recording, transcript and summary, for example in its CRM. Inmotion processes them on that business's behalf to provide the service and does not sell them."
+          ]
+        },
+        {
+          "h2": "Notice and consent",
+          "texto": [
+            "Some states, such as California, Florida, Illinois, Maryland, Massachusetts, Pennsylvania and Washington, require the consent of all parties to record a call. Inmotion Voice can announce at the start of each call that you are speaking with an artificial intelligence assistant and that the call may be recorded, and we recommend that all our clients keep that notice on. If you continue the call after the notice, you consent to the recording.",
+            "Each business that uses Inmotion Voice is responsible for complying with the recording and artificial intelligence laws that apply to it."
+          ]
+        },
+        {
+          "h2": "If you do not want to be recorded",
+          "texto": [
+            "You can hang up and contact the business another way, or ask during the call to be transferred to a person, if the business offers that option."
+          ]
+        },
+        {
+          "h2": "Access to or deletion of a recording",
+          "texto": [
+            "To request a copy or deletion of a recording, contact the business you called. You can also email us at inmotionteam01@gmail.com and we will coordinate with that business."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "seo": {
+        "title": "Cookie Policy | Inmotion",
+        "description": "Which cookies inmotionteam.com uses and how to turn them off."
+      },
+      "h1": "Cookie Policy.",
+      "intro": "This policy explains which cookies and similar technologies inmotionteam.com uses and how you can control them.",
+      "secciones": [
+        {
+          "h2": "What cookies are",
+          "texto": [
+            "Small files a site stores in your browser to remember information, such as your language, or to measure how the site is used."
+          ]
+        },
+        {
+          "h2": "Necessary cookies",
+          "texto": [
+            "They store your language (NEXT_LOCALE cookie) and your choice in the cookie notice (“im-cookies” local storage). Cloudflare may also use technical cookies to protect the site against bots and attacks. The site does not work properly without them, so they cannot be turned off from the notice."
+          ]
+        },
+        {
+          "h2": "Analytics cookies",
+          "texto": [
+            "Google Analytics 4 (_ga and _ga_* cookies) measures, in aggregate, which pages are visited, where visits come from and which buttons are used. Cloudflare Web Analytics measures visits without cookies.",
+            "We do not use advertising or social media cookies."
+          ]
+        },
+        {
+          "h2": "How to turn them off",
+          "texto": [
+            "In the cookie notice choose “Settings” and turn off Analytics. You can also delete or block cookies in your browser settings, or install the Google Analytics opt-out add-on."
+          ]
+        },
+        {
+          "h2": "Contact",
+          "texto": [
+            "If you have questions about cookies, email inmotionteam01@gmail.com."
+          ]
+        }
+      ]
     }
   }
 }
